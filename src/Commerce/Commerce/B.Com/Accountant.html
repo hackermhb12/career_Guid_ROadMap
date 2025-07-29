@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Graphical Career Roadmap: Accountant</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      position: relative;
+      margin-left: 30px;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">Career Roadmap: Accountant</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <!-- Step 1: 10th SSC -->
+    <div class="step connector" onclick="toggleStep('hsc-step')">
+      <h3>10th SSC</h3>
+      <p>Focus on Mathematics & Commerce basics</p>
+    </div>
+
+    <!-- Step 2: 11th & 12th Commerce -->
+    <div id="hsc-step" class="connector hidden" onclick="toggleStep('graduation-step')">
+      <div class="step">
+        <h3>11th & 12th (HSC)</h3>
+        <p>Choose Commerce Stream</p>
+        <button class="show-subjects-btn" onclick="event.stopPropagation(); toggleSubjects('hsc-subjects')">Show Subjects</button>
+        <div id="hsc-subjects" class="subject-tabs">
+          <p>Accountancy, Business Studies, Economics, Mathematics, English</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3: Graduation -->
+    <div id="graduation-step" class="connector hidden" onclick="toggleStep('certifications-step')">
+      <div class="step">
+        <h3>Bachelor’s Degree</h3>
+        <p>B.Com (Accounting), BBA Finance or BBA</p>
+      </div>
+    </div>
+
+    <!-- Step 4: Certifications / Skill Courses -->
+    <div id="certifications-step" class="connector hidden" onclick="toggleStep('internship-step')">
+      <div class="step">
+        <h3>Certifications & Skills</h3>
+        <p>Tally, GST Certification, MS Excel, DCA</p>
+        <button class="show-subjects-btn" onclick="event.stopPropagation(); toggleSubjects('cert-subjects')">Show Courses</button>
+        <div id="cert-subjects" class="subject-tabs">
+          <p>Tally ERP, QuickBooks, GST Filing, Advanced Excel, MIS Reporting</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 5: Internship / Articleship -->
+    <div id="internship-step" class="connector hidden" onclick="toggleStep('entry-job-step')">
+      <div class="step">
+        <h3>Internship / Articleship</h3>
+        <p>Gain hands-on experience at firms or corporates</p>
+      </div>
+    </div>
+
+    <!-- Step 6: Entry-Level Role -->
+    <div id="entry-job-step" class="connector hidden" onclick="toggleStep('development-step')">
+      <div class="step">
+        <h3>Entry-Level Accountant</h3>
+        <p>Accounts Executive / Jr. Accountant in SMEs or freelance</p>
+      </div>
+    </div>
+
+    <!-- Step 7: Professional Development -->
+    <div id="development-step" class="connector hidden" onclick="toggleStep('mid-level-step')">
+      <div class="step">
+        <h3>Professional Development</h3>
+        <p>Pursue CMA/CWA, CPA or M.Com for deeper expertise</p>
+      </div>
+    </div>
+
+    <!-- Step 8: Mid-Level Advancement -->
+    <div id="mid-level-step" class="connector hidden" onclick="toggleStep('senior-step')">
+      <div class="step">
+        <h3>Mid-Level Accountant</h3>
+        <p>Senior Accountant / Accounts Supervisor</p>
+      </div>
+    </div>
+
+    <!-- Step 9: Managerial Roles -->
+    <div id="senior-step" class="connector hidden" onclick="toggleStep('leadership-step')">
+      <div class="step">
+        <h3>Managerial Roles</h3>
+        <p>Accounts Manager / Finance Manager</p>
+      </div>
+    </div>
+
+    <!-- Step 10: Leadership & Specialization -->
+    <div id="leadership-step" class="connector hidden">
+      <div class="step">
+        <h3>Leadership & Specialization</h3>
+        <p>Head of Accounts, CFO track or start own practice</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleStep(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('hidden');
+    }
+    function toggleSubjects(id) {
+      const tab = document.getElementById(id);
+      if (tab) tab.style.display = (tab.style.display === 'block' ? 'none' : 'block');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Career Roadmap: Indian Police Service (IPS)</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      position: relative;
+      margin-left: 30px;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">Career Roadmap: Indian Police Service (IPS)</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <div class="step" onclick="toggleStep('ips-hsc-step')">
+      <h3>10th SSC</h3>
+      <p>Choose Any Stream (Arts/Commerce/Science)</p>
+    </div>
+
+    <div id="ips-hsc-step" class="connector hidden" onclick="toggleStep('ips-degree-step')">
+      <div class="step">
+        <h3>11th & 12th (HSC)</h3>
+        <p>Focus on subjects for competitive exams like Political Science, History, Geography, and Law</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('ips-hsc-subjects')">Show Subjects</button>
+        <div id="ips-hsc-subjects" class="subject-tabs">
+          <p>Political Science, History, Geography, Law</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="ips-degree-step" class="connector hidden" onclick="toggleStep('ips-graduation-step')">
+      <div class="step">
+        <h3>Graduation (Any Stream)</h3>
+        <p>Complete a Bachelor's Degree (BA, BCom, BBA, etc.)</p>
+      </div>
+    </div>
+
+    <div id="ips-graduation-step" class="connector hidden" onclick="toggleStep('ips-upsc-apply-step')">
+      <div class="step">
+        <h3>Apply for UPSC Civil Services</h3>
+        <p>Fill UPSC form & select IPS as a preference</p>
+      </div>
+    </div>
+
+    <div id="ips-upsc-apply-step" class="connector hidden" onclick="toggleStep('ips-prelims-step')">
+      <div class="step">
+        <h3>UPSC Prelims</h3>
+        <p>Qualify General Studies and CSAT (Objective Type)</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('ips-prelims-subjects')">Prelims Syllabus</button>
+        <div id="ips-prelims-subjects" class="subject-tabs">
+          <p>History, Polity, Geography, Economics, Environment, Reasoning, Comprehension</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="ips-prelims-step" class="connector hidden" onclick="toggleStep('ips-mains-step')">
+      <div class="step">
+        <h3>UPSC Mains</h3>
+        <p>9 Papers (Essay, GS I-IV, Optional, Language)</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('ips-mains-subjects')">Mains Syllabus</button>
+        <div id="ips-mains-subjects" class="subject-tabs">
+          <p>GS I-IV: History, Polity, Geography, Economy, Science, Ethics, Optional Subject</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="ips-mains-step" class="connector hidden" onclick="toggleStep('ips-interview-step')">
+      <div class="step">
+        <h3>UPSC Interview</h3>
+        <p>Personality Test (based on knowledge, general awareness, and ethics)</p>
+      </div>
+    </div>
+
+    <div id="ips-interview-step" class="connector hidden" onclick="toggleStep('ips-allotment-step')">
+      <div class="step">
+        <h3>Get IPS Allotment</h3>
+        <p>Service allotted based on merit + preferences</p>
+      </div>
+    </div>
+
+    <div id="ips-allotment-step" class="connector hidden" onclick="toggleStep('ips-training-step')">
+      <div class="step">
+        <h3>Training</h3>
+        <p>Complete training at Sardar Vallabhbhai Patel National Police Academy (SVPNPA)</p>
+      </div>
+    </div>
+
+    <div id="ips-training-step" class="connector hidden">
+      <div class="step">
+        <h3>Posting</h3>
+        <p>After training, you will be posted as a police officer in various regions</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleStep(stepId) {
+      const step = document.getElementById(stepId);
+      if (step) {
+        step.classList.toggle('hidden');
+      }
+    }
+
+    function toggleSubjects(subjectId) {
+      const subjectTab = document.getElementById(subjectId);
+      if (subjectTab) {
+        subjectTab.style.display = subjectTab.style.display === "block" ? "none" : "block";
+      }
+    }
+  </script>
+</body>
+</html>

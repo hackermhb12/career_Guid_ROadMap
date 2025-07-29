@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="http://127.0.0.1:5500/Frontend/src/homepage.html" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹAbout Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Engineering Branches</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .header {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 32px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 1px;
+    }
+
+    .branch-section {
+      padding: 20px;
+    }
+
+    .branch-title {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #00ff2a;
+      padding-bottom: 5px;
+    }
+
+    .job-list {
+      margin-left: 20px;
+      margin-bottom: 20px;
+    }
+
+    .job-item {
+      padding: 5px 0;
+    }
+
+    .job-item::before {
+      content: "→ ";
+      color: #00ff2a;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+    }
+
+    a:hover {
+      color: #00ff2a;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+     Jobs in Engineering Branches
+  </div>
+
+  <div class="branch-section">
+    <div class="branch-title">Civil Engineering</div>
+    <div class="job-list">
+      <div class="job-item"><a href=".\Civil\Structural_Enginee.html">Structural Engineer</a></div>
+      <div class="job-item"><a href="./Civil/Transportation_Engineer.html">Transportation Engineer</a></div>
+      <div class="job-item"><a href="./Civil/Water_Resources_Engineer.html">Water Resources Engineer</a></div>
+      <div class="job-item"><a href="./Civil/Geotechnical_Engineer.html">Geotechnical Engineer</a></div>
+      <div class="job-item"><a href="./Civil/Environmental_Engineer.html">Environmental Engineer</a></div>
+    </div>
+
+    <div class="branch-title">Mechincal Engineering</div>
+    <div class="job-list">
+      <div class="job-item"><a href=".\Mechinal\Design_Engineer.html">Design Engineer</a></div>
+      <div class="job-item"><a href=".\Mechinal\Manufacturing_Engineer.html">Manufacturing Engineer</a></div>
+      <div class="job-item"><a href=".\Mechinal\Thermal_Engineer.html">Thermal Engineer</a></div>
+      <div class="job-item"><a href=".\Mechinal/Automotive_Engineer.html">Automotive Engineer</a></div>
+      <div class="job-item"><a href=".\Mechinal/Aerospace_Engineer.html">Aerospace Engineer</a></div>
+    </div>
+
+    <div class="branch-title">Electrical Engineering</div>
+    <div class="job-list">
+      <div class="job-item"><a href="./Electrical/power_Systems_Engineer.html">Power Systems Engineer</a></div>
+      <div class="job-item"><a href="./Electrical/control_Systems_Engineer.html">Control Systems Engineer</a></div>
+      <div class="job-item"><a href="./Electrical/electronics_Engineer.html">Electronics Engineer</a></div>
+      <div class="job-item"><a href="./Electrical\telicomunication_engineer.html">Telecommunications Engineer</a></div>
+      <div class="job-item"><a href="./Electrical/embedded_Systems_Engineer.html">Embedded Systems Engineer</a></div>
+    </div>
+
+    <div class="branch-title">Computer Science and Engineering</div>
+    <div class="job-list">
+      <div class="job-item"><a href="./Computer/software_Engineer.html">Software Engineer</a></div>
+      <div class="job-item"><a href="./Computer/hardware_Engineer.html">Hardware Engineer</a></div>
+      <div class="job-item"><a href="./Computer/network_Engineer.html">Network Engineer</a></div>
+      <div class="job-item"><a href="./Computer/database_Administrator.html">Database Administrator</a></div>
+      <div class="job-item"><a href="./Computer/cybersecurity_Engineer.html">Cybersecurity Engineer</a></div>
+    </div>
+
+    <div class="branch-title">Chemical Engineering</div>
+    <div class="job-list">
+      <div class="job-item"><a href="./Chemicale/process_enginerring.html">Process Engineer</a></div>
+      <div class="job-item"><a href="./Chemicale/plant_Engineer.html">Plant Engineer</a></div>
+      <div class="job-item"><a href="./Chemicale/research_and_Development_Engineer.html">Research and Development Engineer</a></div>
+      <div class="job-item"><a href="./Chemicale/quality_Control_Engineer.html">Quality Control Engineer</a></div>
+      <div class="job-item"><a href="./Chemicale/Chemical_enginering.html">Safety Engineer</a></div>
+    </div>
+
+    <div class="branch-title">Aerospace Engineering</div>
+    <div class="job-list">
+      <div class="job-item"><a href="./Aerospace/aerodynamics_Engineer.html">Aerodynamics Engineer</a></div>
+      <div class="job-item"><a href="./Aerospace/propulsion_Engineer.html">Propulsion Engineer</a></div>
+      <div class="job-item"><a href="./Aerospace/avionics_Engineer.html">Avionics Engineer</a></div>
+      <div class="job-item"><a href="./Aerospace/systems_Engineer.html">Systems Engineer</a></div>
+      <div class="job-item"><a href="./Aerospace/aerospace_Structural_Engineer.html">Aerospace Engineer</a></div>
+    </div>
+
+    <div class="branch-title">Biotechnology Engineering</div>
+    <div class="job-list">
+      <div class="job-item"><a href="./Biotechnology/bioprocess_Engineer.html">Bioprocess Engineer</a></div>
+      <div class="job-item"><a href="./Biotechnology/biomedical_Engineer.html">Biomedical Engineer</a></div>
+      <div class="job-item"><a href="./Biotechnology/genetic_Engineer.html">Genetic Engineer</a></div>
+      <div class="job-item"><a href="./Biotechnology/environmental_Biotechnologist.htm">Biochemical Engineer</a></div>
+      <div class="job-item"><a href="./Biotechnology/environmental_Biotechnologist.htm">Environmental Biotechnologist</a></div>
+    </div>
+
+    <div class="branch-title">Other Branches</div>
+    <div class="job-list">
+      <div class="job-item"><a href="./Other_Branches/materials_Engineer.html">Materials Engineer</a></div>
+      <div class="job-item"><a href="./Other_Branches/operations_Research_Engineer.html">Operations Research Engineer</a></div>
+      <div class="job-item"><a href="./Other_Branches/drilling_Engineer.html">Drilling Engineer</a></div>
+      <div class="job-item"><a href="./Other_Branches/nuclear_Reactor_Engineer.html>Nuclear Reactor Engineer</a></div>
+      <div class="job-item"><a href="./Other_Branches/textile_Designer.html">Textile Designer</a></div>
+    </div>
+  </div>
+</body>
+</html>

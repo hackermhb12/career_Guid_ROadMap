@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="#" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹ️About Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Career Roadmap: GMAT</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      position: relative;
+      margin-left: 30px;
+    }
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<h1 style="color: #00ff2a; text-align: center;">Career Roadmap: GMAT</h1>
+<div class="roadmap">
+  <div class="vertical-line"></div>
+
+  <div class="step" onclick="toggleStep('gmat-foundation')">
+    <h3>10th Standard (Foundation)</h3>
+    <p>Focus on building strong basics in English, Mathematics, and Logical Reasoning.</p>
+  </div>
+
+  <div id="gmat-foundation" class="connector hidden" onclick="toggleStep('gmat-hsc')">
+    <div class="step">
+      <h3>12th Standard (HSC)</h3>
+      <p>Improve quantitative aptitude and reading comprehension skills.</p>
+    </div>
+  </div>
+
+  <div id="gmat-hsc" class="connector hidden" onclick="toggleStep('gmat-degree')">
+    <div class="step">
+      <h3>Bachelor's Degree (Any Stream)</h3>
+      <p>Complete graduation from any recognized university.</p>
+    </div>
+  </div>
+
+  <div id="gmat-degree" class="connector hidden" onclick="toggleStep('gmat-preparation')">
+    <div class="step">
+      <h3>GMAT Preparation</h3>
+      <p>Prepare for the GMAT exam with books, online courses, and practice tests.</p>
+      <button class="show-subjects-btn" onclick="toggleSubjects('gmat-subjects')">Show Important Subjects</button>
+      <div id="gmat-subjects" class="subject-tabs">
+        <p>Quantitative Reasoning, Verbal Reasoning, Integrated Reasoning, Analytical Writing</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="gmat-preparation" class="connector hidden" onclick="toggleStep('gmat-exam')">
+    <div class="step">
+      <h3>GMAT Exam</h3>
+      <p>Appear for the GMAT exam and aim for a competitive score.</p>
+    </div>
+  </div>
+
+  <div id="gmat-exam" class="connector hidden" onclick="toggleStep('gmat-career')">
+    <div class="step">
+      <h3>Career After GMAT</h3>
+      <p>Apply for MBA programs in top business schools and secure a managerial role in corporations.</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function toggleStep(stepId) {
+    const step = document.getElementById(stepId);
+    if (step) {
+      if (step.classList.contains('hidden')) {
+        step.classList.remove('hidden');
+      } else {
+        step.classList.add('hidden');
+      }
+    }
+  }
+
+  function toggleSubjects(subjectId) {
+    const subjectTab = document.getElementById(subjectId);
+    if (subjectTab) {
+      if (subjectTab.style.display === "none" || subjectTab.style.display === "") {
+        subjectTab.style.display = "block";
+      } else {
+        subjectTab.style.display = "none";
+      }
+    }
+  }
+</script>
+
+</body>
+</html>

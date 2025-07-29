@@ -1,0 +1,369 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="#" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹ️About Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Graphical Career Roadmap: Indian Audit and Accounts Service (IA&AS)</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      position: relative;
+      margin-left: 30px;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">Career Roadmap: Indian Audit and Accounts Service (IA&AS)</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <div class="step" onclick="toggleStep('iaas-hsc-step')">
+      <h3>10th SSC</h3>
+      <p>Choose Any Stream (Preferably Commerce/Arts/Science)</p>
+    </div>
+
+    <div id="iaas-hsc-step" class="connector hidden" onclick="toggleStep('iaas-degree-step')">
+      <div class="step">
+        <h3>11th & 12th (HSC)</h3>
+        <p>Prepare for a bachelor's degree and foundation for UPSC</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('iaas-hsc-subjects')">Show Subjects</button>
+        <div id="iaas-hsc-subjects" class="subject-tabs">
+          <p>Economics, Accountancy, History, Polity, Geography, Maths</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="iaas-degree-step" class="connector hidden" onclick="toggleStep('iaas-upsc-eligibility')">
+      <div class="step">
+        <h3>Graduation (Any Stream)</h3>
+        <p>Complete a Bachelor's Degree (BA/BCom/BSc/Engineering/etc.)</p>
+      </div>
+    </div>
+
+    <div id="iaas-upsc-eligibility" class="connector hidden" onclick="toggleStep('iaas-upsc-preparation')">
+      <div class="step">
+        <h3>Eligible for UPSC</h3>
+        <p>Start preparing for Civil Services Examination (CSE)</p>
+      </div>
+    </div>
+
+    <div id="iaas-upsc-preparation" class="connector hidden" onclick="toggleStep('iaas-upsc-prelims')">
+      <div class="step">
+        <h3>UPSC Preparation</h3>
+        <p>Focus on GS, CSAT, Optional Subject, and Current Affairs</p>
+      </div>
+    </div>
+
+    <div id="iaas-upsc-prelims" class="connector hidden" onclick="toggleStep('iaas-upsc-mains')">
+      <div class="step">
+        <h3>UPSC Prelims</h3>
+        <p>Qualifying Objective Test: GS & CSAT</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('iaas-prelims-syllabus')">Show Syllabus</button>
+        <div id="iaas-prelims-syllabus" class="subject-tabs">
+          <p>History, Polity, Geography, Economics, Environment, Science, Reasoning, Comprehension</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="iaas-upsc-mains" class="connector hidden" onclick="toggleStep('iaas-interview')">
+      <div class="step">
+        <h3>UPSC Mains</h3>
+        <p>9 Papers including Essay, GS I-IV, Optional I & II</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('iaas-mains-syllabus')">Show Paper List</button>
+        <div id="iaas-mains-syllabus" class="subject-tabs">
+          <p>Essay, GS I (History), GS II (Polity), GS III (Economy), GS IV (Ethics), 2 Optional Papers</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="iaas-interview" class="connector hidden" onclick="toggleStep('iaas-selection')">
+      <div class="step">
+        <h3>UPSC Interview</h3>
+        <p>Personality Test (275 marks) assessing leadership, ethics, knowledge</p>
+      </div>
+    </div>
+
+    <div id="iaas-selection" class="connector hidden" onclick="toggleStep('iaas-allotment')">
+      <div class="step">
+        <h3>Get Allotted to IA&AS</h3>
+        <p>Based on CSE rank and preferences</p>
+      </div>
+    </div>
+
+    <div id="iaas-allotment" class="connector hidden" onclick="toggleStep('iaas-training')">
+      <div class="step">
+        <h3>Training at NAAA, Shimla</h3>
+        <p>Professional training at National Academy of Audit & Accounts</p>
+      </div>
+    </div>
+
+    <div id="iaas-training" class="connector hidden">
+      <div class="step">
+        <h3>Posting as Assistant Accountant General</h3>
+        <p>Start career in IA&AS and serve under CAG of India</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleStep(stepId) {
+      const step = document.getElementById(stepId);
+      if (step) {
+        step.classList.toggle('hidden');
+      }
+    }
+
+    function toggleSubjects(subjectId) {
+      const subjectTab = document.getElementById(subjectId);
+      if (subjectTab) {
+        subjectTab.style.display = subjectTab.style.display === "block" ? "none" : "block";
+      }
+    }
+  </script>
+</body>
+</html>

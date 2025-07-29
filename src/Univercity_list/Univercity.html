@@ -1,0 +1,168 @@
+
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Navbar Page with Icons and Logo</title><style>body{margin:0;font-family:Arial,sans-serif;background-color:#05111b;color:white}.logo{background-color:#0b1f2d;text-align:center;padding:15px 0;font-size:28px;font-weight:bold;color:#00ff2a;border-bottom:2px solid #00ff2a;letter-spacing:2px}.navbar{display:flex;justify-content:space-between;align-items:center;background-color:#0b1f2d;padding:10px 20px;border-bottom:2px solid #00ff2a}.navbar-left,.navbar-right{display:flex;align-items:center}.menu-icon,.profile-icon{font-size:24px;color:#00ff2a;margin-right:20px;cursor:pointer}.nav-link{color:white;text-decoration:none;margin-right:20px;font-size:18px;display:flex;align-items:center}.nav-link i{margin-right:6px;color:#00ff2a;font-size:20px}.nav-link:hover{color:#00ff2a}.search-container{position:relative}.search-box{padding:6px 10px 6px 35px;border:2px solid #00ff2a;border-radius:5px;background-color:#05111b;color:white;outline:none;width:250px}.search-icon{position:absolute;top:50%;left:10px;transform:translateY(-50%);color:#00ff2a;font-size:18px}.sidebar{width:250px;height:100vh;background-color:#0b1f2d;display:flex;flex-direction:column;padding-top:20px;box-shadow:2px 0 10px #00ff2a;position:fixed;top:0;left:-250px;transition:left 0.3s ease}.sidebar.open{left:0}.sidebar a{padding:15px 20px;text-decoration:none;color:#00ff2a;font-size:18px;transition:0.3s;position:relative}.sidebar a:hover{background-color:#05111b;color:#ffffff}.sidebar a::after{content:'';position:absolute;height:2px;width:0;bottom:8px;left:20px;background:#00ff2a;transition:width 0.3s}.sidebar a:hover::after{width:70%}.sidebar .close-btn{color:#00ff2a;font-size:24px;text-align:right;padding:10px;cursor:pointer}.main{margin-left:260px;padding:20px}@media (max-width:768px){.sidebar{width:200px}.main{margin-left:210px}.navbar{flex-direction:column;align-items:flex-start}.navbar-left,.navbar-right{flex-direction:column;align-items:flex-start}.menu-icon,.profile-icon{font-size:22px;margin-right:10px}.nav-link{font-size:16px;margin-right:10px}.search-box{width:200px}.sidebar a{font-size:16px}.logo{font-size:24px;padding:10px 0;}}</style></head><body><div class="logo">My Career Guide</div><nav class="navbar"><div class="navbar-left"><div class="menu-icon" onclick="toggleSidebar('mainSidebar', 'courseSidebar')">☰</div><a href="#" class="nav-link" onclick="toggleSidebar('courseSidebar', 'mainSidebar')"><i class="fas fa-home"></i>🏡 Home</a><div class="search-container"><i class="fas fa-search search-icon">🔍</i><input type="text" placeholder="Search..." class="search-box"></div></div><div class="navbar-right"><a href="#" class="nav-link" onclick="toggleSidebar('courseSidebar', 'mainSidebar')"><i class="fas fa-book"></i> 📖Course Resources</a><a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹ️About Us</a><div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div></div></nav><div class="sidebar" id="courseSidebar"><span class="close-btn" onclick="closeSidebar('courseSidebar')">X</span><a href="https://youtube.com/playlist?list=PLj6IAFb6Mmm_3BPTyUP9zLvC-b4W36wd2&si=ELGg4I6zRj1hBYqM"><i class="fas fa-stethoscope"></i> Medical Receptionist</a><a href="https://youtu.be/Lnh49mScSnc?si=xKekkkkD5Q2znO76"><i class="fas fa-clipboard-list"></i> Medical Records Clerk</a><a href="https://youtube.com/playlist?list=PLYH7i6iD7D1HzydQSKA4IdpInx54OHCqV&si=i1y2p2QPAUmPiTuz"><i class="fas fa-notes-medical"></i> Medical Billing Specialist</a><a href="https://alison.com/topic/learn/153779/learning-outcomes"><i class="fas fa-user-md"></i> Medical Assistant</a><a href="https://alison.com/course/phlebotomy-basic-principles-and-practices"><i class="fas fa-syringe"></i> Phlebotomy Technician</a><a href="https://alison.com/topic/learn/150731/learning-outcomes"><i class="fas fa-heartbeat"></i> ECG Technician</a><a href="https://alison.com/topic/learn/162315/introduction-to-medical-laboratory-technology-learning-outcomes"><i class="fas fa-flask"></i> Medical Laboratory Assistant</a><a href="https://alison.com/topic/learn/134444/learning-outcomes"><i class="fas fa-briefcase-medical"></i> Nursing Assistant (NA)</a></div><div class="sidebar" id="mainSidebar"><span class="close-btn" onclick="closeSidebar('mainSidebar')">X</span><a href="Eaducation\my10tree.html">Education</a><a href="#">Graduation</a><a href="#">Post Graduation</a><a href="jobs\JobList.html">Jobs</a><a href="#">Business</a><a href="Univercity_list\Univercity.html">Top Universities</a><a href="Top_colllages\TopCollages.html">Top Colleges</a><a href="Exam _list.html">Competitive Exams</a><a href="#">Technical Exams</a></div><div class="main"><h1>Welcome to My Career Guide</h1><p>Select an option from the navbar to explore more.</p></div><script>function toggleSidebar(sidebarId, closeOtherSidebarId){const sidebar=document.getElementById(sidebarId);const otherSidebar=document.getElementById(closeOtherSidebarId);if(otherSidebar.classList.contains('open')){otherSidebar.classList.remove('open')}sidebar.classList.toggle('open')}function profileClick(){alert('Profile clicked!')}function aboutUsClick(){alert('About Us clicked!')}function closeSidebar(sidebarId){const sidebar=document.getElementById(sidebarId);sidebar.classList.remove('open')}</script><script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script></body></html>
+
+
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Top Universities in India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+      padding: 20px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    h2, h3 {
+      color: #00ff2a;
+      margin-top: 0;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 20px;
+    }
+
+    .category {
+      background-color: #0b1f2d;
+      border-radius: 10px;
+      padding: 20px;
+      transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    .category:hover {
+      border: 2px solid #00ff2a;
+      box-shadow: 0 0 10px #00ff2a66;
+    }
+
+    .subcategory {
+      margin-top: 20px;
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+      margin: 10px 0 0 0;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: white;
+      text-decoration: none;
+      transition: background-color 0.3s, border 0.3s, color 0.3s;
+      padding: 4px 6px;
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    a:hover {
+      color: #00ff2a;
+      background-color: #112530;
+      border: 1px solid #00ff2a;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h2> Top Universities in India</h2>
+
+  <div class="container">
+
+    <div class="category">
+      <h3>🏛️ Top Central Universities</h3>
+      <ul>
+        <li><a href="https://www.jnu.ac.in/" target="_blank">Jawaharlal Nehru University (JNU) – New Delhi</a></li>
+        <li><a href="https://www.du.ac.in/" target="_blank">University of Delhi (DU) – New Delhi</a></li>
+        <li><a href="https://www.bhu.ac.in/" target="_blank">Banaras Hindu University (BHU) – Varanasi</a></li>
+        <li><a href="https://www.amu.ac.in/" target="_blank">Aligarh Muslim University (AMU) – Aligarh</a></li>
+        <li><a href="https://www.uohyd.ac.in/" target="_blank">University of Hyderabad – Hyderabad</a></li>
+      </ul>
+    </div>
+
+    <div class="category">
+      <h3>🏫 Top IITs (Deemed Universities)</h3>
+      <ul>
+        <li><a href="https://www.iitm.ac.in/" target="_blank">IIT Madras – Chennai</a></li>
+        <li><a href="https://www.iitd.ac.in/" target="_blank">IIT Delhi – New Delhi</a></li>
+        <li><a href="https://www.iitb.ac.in/" target="_blank">IIT Bombay – Mumbai</a></li>
+        <li><a href="https://www.iitk.ac.in/" target="_blank">IIT Kanpur – Kanpur</a></li>
+        <li><a href="https://www.iitkgp.ac.in/" target="_blank">IIT Kharagpur – Kharagpur</a></li>
+        <li><a href="https://www.iitr.ac.in/" target="_blank">IIT Roorkee – Roorkee</a></li>
+        <li><a href="https://www.iitg.ac.in/" target="_blank">IIT Guwahati – Guwahati</a></li>
+      </ul>
+    </div>
+
+    <div class="category">
+      <h3>🏢 Top IIMs (Management-Focused)</h3>
+      <ul>
+        <li><a href="https://www.iima.ac.in/" target="_blank">IIM Ahmedabad – Gujarat</a></li>
+        <li><a href="https://www.iimb.ac.in/" target="_blank">IIM Bangalore – Karnataka</a></li>
+        <li><a href="https://www.iimcal.ac.in/" target="_blank">IIM Calcutta – West Bengal</a></li>
+        <li><a href="https://www.iiml.ac.in/" target="_blank">IIM Lucknow – Uttar Pradesh</a></li>
+        <li><a href="https://www.iimk.ac.in/" target="_blank">IIM Kozhikode – Kerala</a></li>
+      </ul>
+    </div>
+
+    <div class="category">
+      <h3>🧪 Top Institutes of Science & Research</h3>
+      <ul>
+        <li><a href="https://www.iisc.ac.in/" target="_blank">Indian Institute of Science (IISc) – Bangalore</a></li>
+        <li><a href="https://www.tifr.res.in/" target="_blank">Tata Institute of Fundamental Research (TIFR) – Mumbai</a></li>
+        <li><a href="https://www.isical.ac.in/" target="_blank">Indian Statistical Institute (ISI) – Kolkata</a></li>
+        <li><a href="https://www.tiss.edu/" target="_blank">Tata Institute of Social Sciences (TISS) – Mumbai</a></li>
+        <li><a href="https://www.jncasr.ac.in/" target="_blank">JNCASR – Bangalore</a></li>
+      </ul>
+    </div>
+
+    <div class="category">
+      <h3>🏥 Top Medical Universities/Institutions</h3>
+      <ul>
+        <li><a href="https://www.aiims.edu/" target="_blank">AIIMS – New Delhi</a></li>
+        <li><a href="https://www.cmch-vellore.edu/" target="_blank">CMC – Vellore</a></li>
+        <li><a href="https://pgimer.edu.in/" target="_blank">PGIMER – Chandigarh</a></li>
+        <li><a href="https://www.jipmer.edu.in/" target="_blank">JIPMER – Puducherry</a></li>
+        <li><a href="https://www.manipal.edu/kmc-manipal.html" target="_blank">Kasturba Medical College – Manipal</a></li>
+      </ul>
+    </div>
+
+    <div class="category">
+      <h3>🧑‍🎓 Top Private Universities</h3>
+      <ul>
+        <li><a href="https://www.ashoka.edu.in/" target="_blank">Ashoka University – Sonipat</a></li>
+        <li><a href="https://manipal.edu/" target="_blank">Manipal Academy of Higher Education (MAHE)</a></li>
+        <li><a href="https://www.snu.edu.in/" target="_blank">Shiv Nadar University – Greater Noida</a></li>
+        <li><a href="https://www.bits-pilani.ac.in/" target="_blank">BITS Pilani – Pilani</a></li>
+        <li><a href="https://www.amity.edu/" target="_blank">Amity University – Noida</a></li>
+        <li><a href="https://www.srmuniv.ac.in/" target="_blank">SRM Institute of Science and Technology – Chennai</a></li>
+        <li><a href="https://www.vit.ac.in/" target="_blank">VIT University – Vellore</a></li>
+      </ul>
+    </div>
+
+    <div class="category">
+      <h3>🎓 Top State Universities</h3>
+      <ul>
+        <li><a href="https://www.unipune.ac.in/" target="_blank">Savitribai Phule Pune University – Pune</a></li>
+        <li><a href="https://www.caluniv.ac.in/" target="_blank">University of Calcutta – Kolkata</a></li>
+        <li><a href="https://mu.ac.in/" target="_blank">University of Mumbai – Mumbai</a></li>
+        <li><a href="https://www.jaduniv.edu.in/" target="_blank">Jadavpur University – Kolkata</a></li>
+        <li><a href="https://www.osmania.ac.in/" target="_blank">Osmania University – Hyderabad</a></li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>

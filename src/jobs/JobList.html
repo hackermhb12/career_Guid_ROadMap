@@ -1,0 +1,293 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="#" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹ️About Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Roles in India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+      padding: 20px;
+    }
+
+    h2, h3, h4 {
+      color: #00ff2a;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .category {
+      background-color: #0b1f2d;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      padding: 15px;
+      transition: border 0.3s;
+    }
+
+    .category:hover {
+      border: 2px solid #00ff2a;
+      box-shadow: 0 0 10px #00ff2a66;
+    }
+
+    .subcategory {
+      margin-top: 20px;
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 30px;
+    }
+
+    a {
+      color: white;
+      text-decoration: none;
+      display: inline-block;
+      padding: 4px 8px;
+      margin: 4px 0;
+      border: none;
+      border-radius: 6px;
+      transition: background-color 0.3s, border 0.3s;
+    }
+
+    a:hover {
+      color: #00ff2a;
+      background-color: #112530;
+      border: 1px solid #00ff2a;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2><a href="..\JobOFengineering\JobOFengineering.html">5. Engineering Sector </a></h2>
+      </div>
+
+    
+
+    <div class="category">
+      <h2>6. Government & Public Sector</h2>
+      <div class="subcategory">
+        <h3>A. Civil Services (UPSC & State PSCs)</h3>
+        <ul>
+          <li><a href="../exams/Compative_exam/UPSC_Civil_Services.html">IAS</a></li>
+          <li><a href="../exams/Compative_exam/UPSC_Civil_Services.html">IPS</a></li>
+          <li><a href="../exams/Compative_exam/UPSC_Civil_Services.html">IFS</a></li>
+          <li><a href="../exams/Compative_exam/UPSC_Civil_Services.html">IRS</a></li>
+          <li><a href="../exams/Compative_exam/UPSC_Civil_Services.html">PCS / Tehsildar / BDO</a></li>
+        </ul>
+      </div>
+      <div class="subcategory">
+        <h3>B. Public Sector Undertakings (PSUs)</h3>
+        <ul>
+          <li><a href="#">ONGC Engineer</a></li>
+          <li><a href="#">NTPC Executive</a></li>
+          <li><a href="#">BHEL Management Trainee</a></li>
+          <li><a href="#">SAIL Technician</a></li>
+          <li><a href="#">IOCL Marketing Officer</a></li>
+          <li><a href="#">HAL Aerospace Engineer</a></li>
+        </ul>
+      </div>
+      <div class="subcategory">
+        <h3>C. Other Government Roles</h3>
+        <ul>
+          <li><a href="..\commen-services\commen-services\IRPS.html">Railway Officer</a></li>
+          <li><a href="..\exams\Compative_exam\SSC_CGL.html">SSC CGL/CHSL</a></li>
+          <li><a href="#">Bank PO/Clerk</a></li>
+          <li><a href="#">LIC AAO/AO</a></li>
+          <li><a href="#">Defence Services</a></li>
+          <li><a href="#">Postal Service Officer</a></li>
+          <li><a href="#">Municipal Jobs</a></li>
+          <li><a href="#">DRDO/ISRO Scientist</a></li>
+        </ul>
+      </div>
+      <!-- Add this inside the <div class="container"> where other categories are listed -->
+<div class="category">
+  <h2>7. Law & Legal Services</h2>
+  <div class="subcategory">
+    <h3>A. Legal Professions</h3>
+    <ul>
+      <li><a href="..\LAW\LAW\Civil_Lawyer.html">Civil Lawyer</a></li>
+      <li><a href="..\LAW\LAW\Corporate_Lawyer.html">Corporate Lawyer</a></li>
+      <li><a href="..\LAW\LAW\Criminal_Lawyer.html">Criminal Lawyer</a></li>
+      <li><a href="..\LAW\LAW\Family_Lawyer.html">Family Lawyer</a></li>
+      <li><a href="..\LAW\LAW\Human_Rights_Lawyer.HTML">Human Rights Advocate</a></li>
+      <li><a href="..\LAW\LAW\Intellectual_Property_(IP)_Lawyer.html">Immigration Lawyer</a></li>
+      <li><a href="..\LAW\LAW\Intellectual_Property_(IP)_Lawyer.html">Intellectual Property Lawyer</a></li>
+      <li><a href="..\LAW\LAW\Legal_Advisor.html">Legal Advisor</a></li>
+      <li><a href="..\LAW\LAW\Public_Prosecutor.html">Public Prosecutor</a></li>
+      <li><a href="..\LAW\LAW\Tax_Lawyer.html">Tax Lawyer</a></li>
+    </ul>
+  </div>
+</div>
+
+
+      <div class="subcategory">
+        <h3>D. Jobs of Engineering Field</h3>
+        <ul>
+          <li><a href="../JobOfEngineering/JobOfEngineering.html">Engineering Roles</a></li>
+        </ul>    
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,1112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="#" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹ️About Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Top Colleges of Assam</title>
+  <style>
+    body {
+      background-color: #05111b;
+      color: #00ff2a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #00ff2a;
+      text-align: center;
+    }
+    h2 {
+      color: #00d400; /* Lighter green for state names */
+      text-align: center;
+    }
+    .state-section {
+      margin: 40px 0;
+      padding: 20px;
+      background-color: #0b1f2d;
+      border: 2px solid #00ff2a;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #00ff2a;
+    }
+    .field-box {
+      background-color: #1a2a3b;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      border: 2px solid #00ff2a;
+      text-align: center;
+    }
+    h3 {
+      color: #00b300; /* Darker green for section titles */
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+      text-align: center;
+    }
+    li {
+      margin: 8px 0;
+      color: #ffffff; /* White for sublist items */
+    }
+    a {
+      color: #00ff2a;
+      text-decoration: none;
+    }
+    a:hover {
+      color: #00ffaa;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  
+
+  <h1>🇮🇳 Top Colleges of Assam</h1>
+
+  <!-- Assam Section -->
+  <div class="state-section">
+    <h2>Assam</h2>
+
+    <!-- Engineering & Technology Box -->
+    <div class="field-box">
+      <h3>Engineering & Technology</h3>
+      <ul>
+        <li><a href="http://www.iitg.ac.in/" target="_blank">IIT Guwahati – Guwahati</a></li>
+        <li><a href="https://www.nits.ac.in/" target="_blank">NIT Silchar – Silchar</a></li>
+        <li><a href="https://aec.ac.in/" target="_blank">Assam Engineering College – Guwahati</a></li>
+        <li><a href="https://jecassam.ac.in/" target="_blank">Jorhat Engineering College – Jorhat</a></li>
+        <li><a href="https://www.tezu.ernet.in/" target="_blank">Tezpur University – Tezpur</a></li>
+      </ul>
+    </div>
+
+    <!-- Medical & Health Sciences Box -->
+    <div class="field-box">
+      <h3>Medical & Health Sciences</h3>
+      <ul>
+        <li><a href="https://www.amc.edu.in/" target="_blank">Assam Medical College – Dibrugarh</a></li>
+        <li><a href="https://gmch.assam.gov.in/" target="_blank">GMCH – Guwahati</a></li>
+        <li><a href="http://www.smch.org/" target="_blank">Silchar Medical College – Silchar</a></li>
+      </ul>
+    </div>
+
+    <!-- Science, Arts & General Education Box -->
+    <div class="field-box">
+      <h3>Science, Arts & General Education</h3>
+      <ul>
+        <li><a href="https://gauhati.ac.in/" target="_blank">Gauhati University – Guwahati</a></li>
+        <li><a href="https://cottonuniversity.ac.in/" target="_blank">Cotton University – Guwahati</a></li>
+      </ul>
+    </div>
+
+    <!-- Bonus Institutions Box -->
+    <div class="field-box">
+      <h3>Bonus Institutions</h3>
+      <ul>
+        <li><a href="https://www.dbuniversity.ac.in/" target="_blank">Assam Don Bosco University – Guwahati</a></li>
+        <li><a href="https://www.dibru.ac.in/" target="_blank">Dibrugarh University – Dibrugarh</a></li>
+        <li><a href="https://www.aau.ac.in/" target="_blank">Assam Agricultural University – Jorhat</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <h1>🇮🇳 Top Colleges of Andhra Pradesh</h1>
+
+  <!-- Andhra Pradesh Section -->
+  <div class="state-section">
+    <h2>Andhra Pradesh</h2>
+
+    <!-- Engineering & Technology Box -->
+    <div class="field-box">
+      <h3>Engineering & Technology</h3>
+      <ul>
+        <li><a href="https://www.iittp.ac.in/" target="_blank">IIT Tirupati – Tirupati</a></li>
+        <li><a href="https://www.andhrauniversity.edu.in/" target="_blank">Andhra University College of Engineering – Visakhapatnam</a></li>
+        <li><a href="https://www.jntuk.edu.in/" target="_blank">JNTU – Kakinada</a></li>
+        <li><a href="https://www.svucet.in/" target="_blank">Sri Venkateswara University College of Engineering – Tirupati</a></li>
+        <li><a href="https://www.gitam.edu/" target="_blank">GITAM – Visakhapatnam</a></li>
+        <li><a href="https://kluniversity.in/" target="_blank">KL University – Vijayawada</a></li>
+        <li><a href="https://vignan.edu/" target="_blank">Vignan’s Foundation – Guntur</a></li>
+        <li><a href="https://www.srec.ac.in/" target="_blank">Velagapudi Ramakrishna Siddhartha Engineering College – Vijayawada</a></li>
+        <li><a href="https://www.gvpce.ac.in/" target="_blank">Gayatri Vidya Parishad College of Engineering – Visakhapatnam</a></li>
+        <li><a href="https://www.rvrjcce.ac.in/" target="_blank">RVR & JC College of Engineering – Guntur</a></li>
+      </ul>
+    </div>
+
+    <!-- Medical Box -->
+    <div class="field-box">
+      <h3>Medical</h3>
+      <ul>
+        <li><a href="https://www.gunturmedicalcollege.ac.in/" target="_blank">Guntur Medical College – Guntur</a></li>
+        <li><a href="https://siddharthamedicalcollege.edu.in/" target="_blank">Siddhartha Medical College – Vijayawada</a></li>
+        <li><a href="http://www.andhramedicalcollege.ac.in/" target="_blank">Andhra Medical College – Visakhapatnam</a></li>
+      </ul>
+    </div>
+
+    <!-- Management & General Box -->
+    <div class="field-box">
+      <h3>Management & General</h3>
+      <ul>
+        <li><a href="https://iimv.ac.in/" target="_blank">IIM Visakhapatnam – Visakhapatnam</a></li>
+        <li><a href="https://nagarjunauniversity.ac.in/" target="_blank">Acharya Nagarjuna University – Guntur</a></li>
+        <li><a href="https://www.svuniversity.edu.in/" target="_blank">Sri Venkateswara University – Tirupati</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <h1>🇮🇳 Top Colleges of Arunachal Pradesh</h1>
+
+  <!-- Arunachal Pradesh Section -->
+  <div class="state-section">
+    <h2>Arunachal Pradesh</h2>
+
+    <!-- Engineering & Technology Box -->
+    <div class="field-box">
+      <h3>Engineering & Technology</h3>
+      <ul>
+        <li><a href="https://www.nitap.ac.in/" target="_blank">NIT Arunachal Pradesh – Yupia</a></li>
+        <li><a href="http://www.nerist.ac.in/" target="_blank">NERIST – Nirjuli</a></li>
+        <li><a href="https://www.apdhte.nic.in/polytechnic.html" target="_blank">Government Polytechnic College – Roing</a></li>
+      </ul>
+    </div>
+
+    <!-- Science, Arts & General Education Box -->
+    <div class="field-box">
+      <h3>Science, Arts & General Education</h3>
+      <ul>
+        <li><a href="https://rgu.ac.in/" target="_blank">Rajiv Gandhi University – Itanagar</a></li>
+        <li><a href="https://dngc.ac.in/" target="_blank">Dera Natung Government College – Itanagar</a></li>
+        <li><a href="https://jncpasighat.edu.in/" target="_blank">Jawaharlal Nehru College – Pasighat</a></li>
+      </ul>
+    </div>
+
+    <!-- Private Universities & Professional Studies Box -->
+    <div class="field-box">
+      <h3>Private Universities & Professional Studies</h3>
+      <ul>
+        <li><a href="https://www.himalayanuniversity.com/" target="_blank">Himalayan University – Itanagar</a></li>
+        <li><a href="https://www.arunachaluniversity.ac.in/" target="_blank">Arunachal University of Studies – Namsai</a></li>
+        <li><a href="https://www.apexuniversity.edu.in/" target="_blank">Apex Professional University – Pasighat</a></li>
+        <li><a href="https://www.neftu.edu.in/" target="_blank">NEFTU – Aalo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <h1>🇮🇳 Top Colleges of Andhra Pradesh</h1>
+
+  <!-- Andhra Pradesh Section -->
+  <div class="state-section">
+    <h2>Andhra Pradesh</h2>
+
+    <div class="field-box">
+      <h3>Engineering & Technical Colleges</h3>
+      <ul>
+        <li><a href="https://www.iittp.ac.in/" target="_blank">IIT Tirupati – Tirupati</a></li>
+        <li><a href="https://www.nitt.edu/" target="_blank">National Institute of Technology (NIT) – Tadepalligudem</a></li>
+        <li><a href="https://www.andhrauniversity.edu.in/" target="_blank">Andhra University College of Engineering – Visakhapatnam</a></li>
+        <li><a href="https://www.jntuk.edu.in/" target="_blank">Jawaharlal Nehru Technological University (JNTU) – Kakinada</a></li>
+        <li><a href="https://www.gmrit.org/" target="_blank">GMR Institute of Technology – Rajam</a></li>
+        <li><a href="http://www.gvpce.ac.in/" target="_blank">Gayatri Vidya Parishad College of Engineering – Visakhapatnam</a></li>
+        <li><a href="https://www.svec.education/" target="_blank">Sree Vidyanikethan Engineering College – Tirupati</a></li>
+        <li><a href="http://vvitguntur.com/" target="_blank">Vasireddy Venkatadri Institute of Technology – Guntur</a></li>
+        <li><a href="https://www.vrsiddhartha.ac.in/" target="_blank">Velagapudi Ramakrishna Siddhartha Engineering College – Vijayawada</a></li>
+        <li><a href="https://www.rvrjcce.ac.in/" target="_blank">RVR & JC College of Engineering – Guntur</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Medical Colleges</h3>
+      <ul>
+        <li><a href="https://amc.edu.in/" target="_blank">Andhra Medical College – Visakhapatnam</a></li>
+        <li><a href="http://smcvja.in/" target="_blank">Siddhartha Medical College – Vijayawada</a></li>
+        <li><a href="http://gmcguntur.ac.in/" target="_blank">Guntur Medical College – Guntur</a></li>
+        <li><a href="https://www.svmctpt.edu.in/" target="_blank">Sri Venkateswara Medical College – Tirupati</a></li>
+        <li><a href="https://rmckakinada.com/" target="_blank">Rangaraya Medical College – Kakinada</a></li>
+        <li><a href="https://kurnoolmedicalcollege.ac.in/" target="_blank">Kurnool Medical College – Kurnool</a></li>
+        <li>Government Medical College – Anantapur</li>
+        <li><a href="http://www.asram.in/" target="_blank">Alluri Sitarama Raju Academy of Medical Sciences – Eluru</a></li>
+        <li><a href="https://gems.edu.in/" target="_blank">Great Eastern Medical School and Hospital – Srikakulam</a></li>
+        <li><a href="https://www.acsrgmcnlr.edu.in/" target="_blank">ACSR Government Medical College – Nellore</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Law Colleges</h3>
+      <ul>
+        <li><a href="https://www.andhrauniversity.edu.in/college/college-of-law/" target="_blank">Andhra University College of Law – Visakhapatnam</a></li>
+        <li>Dr. B.R. Ambedkar College of Law – Visakhapatnam</li>
+        <li><a href="https://dsnlu.ac.in/" target="_blank">Damodaram Sanjivayya National Law University (DSNLU) – Visakhapatnam</a></li>
+        <li><a href="http://www.spmvv.ac.in/" target="_blank">Sri Padmavati Mahila Visvavidyalayam – Tirupati</a></li>
+        <li><a href="https://www.skuniversity.ac.in/" target="_blank">Sri Krishnadevaraya University College of Law – Anantapur</a></li>
+        <li>DNR College of Law – Bhimavaram</li>
+        <li>Jagarlamudi Chandramouli College of Law – Guntur</li>
+        <li>Indira Priyadarshini Law College – Ongole</li>
+        <li>VR Law College – Nellore</li>
+        <li>VRS & YRN College of Law – Chirala</li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Pharmacy Colleges</h3>
+      <ul>
+        <li><a href="https://www.andhrauniversity.edu.in/college/college-of-pharmaceutical-sciences/" target="_blank">Andhra University College of Pharmaceutical Sciences – Visakhapatnam</a></li>
+        <li><a href="https://www.kvsrsiddhartha.ac.in/" target="_blank">KVSR Siddhartha College of Pharmaceutical Sciences – Vijayawada</a></li>
+        <li><a href="https://www.vignanpharmacycollege.org/" target="_blank">Vignan Pharmacy College – Guntur</a></li>
+        <li><a href="http://www.riper.ac.in/" target="_blank">Raghavendra Institute of Pharmaceutical Education & Research – Anantapur</a></li>
+        <li><a href="http://ncp.ac.in/" target="_blank">Nirmala College of Pharmacy – Guntur</a></li>
+        <li><a href="http://chalapathipharmacy.ac.in/" target="_blank">Chalapathi Institute of Pharmaceutical Sciences – Guntur</a></li>
+        <li>Sri Padmavathi School of Pharmacy – Tirupati</li>
+        <li>Sanketika Vidya Parishad Institute of Pharmaceutical Sciences – Visakhapatnam</li>
+        <li><a href="https://www.chips.ac.in/" target="_blank">Chebrolu Hanumaiah Institute of Pharmaceutical Sciences – Guntur</a></li>
+        <li><a href="https://viper.ac.in/" target="_blank">Vishnu Institute of Pharmaceutical Education and Research – Bhimavaram</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Arts, Science & General Colleges</h3>
+      <ul>
+        <li><a href="https://www.andhrauniversity.edu.in/" target="_blank">Andhra University – Visakhapatnam</a></li>
+        <li><a href="http://nagarjunauniversity.ac.in/" target="_blank">Acharya Nagarjuna University – Guntur</a></li>
+        <li><a href="https://www.svuniversity.edu.in/" target="_blank">Sri Venkateswara University – Tirupati</a></li>
+        <li><a href="https://www.nannayauniversity.info/" target="_blank">Adikavi Nannaya University – Rajahmundry</a></li>
+        <li><a href="https://kru.ac.in/" target="_blank">Krishna University – Machilipatnam</a></li>
+        <li><a href="https://rayalaseemauniversity.ac.in/" target="_blank">Rayalaseema University – Kurnool</a></li>
+        <li><a href="https://www.dravidianuniversity.ac.in/" target="_blank">Dravidian University – Kuppam</a></li>
+        <li><a href="https://yvu.edu.in/" target="_blank">Yogi Vemana University – Kadapa</a></li>
+        <li><a href="https://vsu.ac.in/" target="_blank">Vikrama Simhapuri University – Nellore</a></li>
+        <li>Satavahana University – Karimnagar</li>
+      </ul>
+    </div>
+  </div>
+
+  <h1>🇮🇳 Top Colleges of Bihar</h1>
+
+  <div class="state-section">
+    <h2>Bihar</h2>
+
+    <div class="field-box">
+      <h3>Engineering & Technical Colleges</h3>
+      <ul>
+        <li><a href="https://www.iitp.ac.in/" target="_blank">IIT Patna – Patna</a></li>
+        <li><a href="https://www.nitp.ac.in/" target="_blank">NIT Patna – Patna</a></li>
+        <li><a href="https://www.mitmuzaffarpur.org/" target="_blank">Muzaffarpur Institute of Technology – Muzaffarpur</a></li>
+        <li><a href="https://www.gcegaya.ac.in/" target="_blank">Gaya College of Engineering – Gaya</a></li>
+        <li><a href="https://dce-darbhanga.org/" target="_blank">Darbhanga College of Engineering – Darbhanga</a></li>
+        <li><a href="https://bcebakhtiyarpur.ac.in/" target="_blank">Bakhtiyarpur College of Engineering – Patna</a></li>
+        <li><a href="https://ncechandi.ac.in/" target="_blank">Nalanda College of Engineering – Nalanda</a></li>
+        <li><a href="https://keck.ac.in/" target="_blank">Katihar Engineering College – Katihar</a></li>
+        <li><a href="https://www.mcemotihari.ac.in/" target="_blank">Motihari College of Engineering – Motihari</a></li>
+        <li><a href="https://www.bcebhagalpur.ac.in/" target="_blank">Bhagalpur College of Engineering – Bhagalpur</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Medical Colleges</h3>
+      <ul>
+        <li><a href="https://aiimspatna.edu.in/" target="_blank">AIIMS Patna – Patna</a></li>
+        <li><a href="https://pmchpatna.in/" target="_blank">Patna Medical College and Hospital – Patna</a></li>
+        <li><a href="https://nmchpatna.org/" target="_blank">Nalanda Medical College and Hospital – Patna</a></li>
+        <li><a href="https://www.igims.org/" target="_blank">IGIMS – Patna</a></li>
+        <li><a href="https://dmc.edu.in/" target="_blank">Darbhanga Medical College – Darbhanga</a></li>
+        <li><a href="https://anmmc.ac.in/" target="_blank">Anugrah Narayan Magadh Medical College – Gaya</a></li>
+        <li><a href="https://www.tmbuniv.ac.in/" target="_blank">Jawaharlal Nehru Medical College – Bhagalpur</a></li>
+        <li><a href="https://vimspawapuri.org/" target="_blank">Vardhman Institute of Medical Sciences – Pawapuri</a></li>
+        <li><a href="https://skmchmuzaffarpur.org/" target="_blank">Shri Krishna Medical College and Hospital – Muzaffarpur</a></li>
+        <li><a href="https://gmcbettiah.org/" target="_blank">Government Medical College – Bettiah</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Law Colleges</h3>
+      <ul>
+        <li><a href="https://www.cnlu.ac.in/" target="_blank">Chanakya National Law University – Patna</a></li>
+        <li><a href="https://www.patnalawcollege.ac.in/" target="_blank">Patna Law College – Patna</a></li>
+        <li><a href="https://skjlawcollege.ac.in/" target="_blank">S.K.J. Law College – Muzaffarpur</a></li>
+        <li><a href="https://mslawcollege.org/" target="_blank">Mahadeo Singh Law College – Bhagalpur</a></li>
+        <li><a href="https://www.biharinstituteoflaw.in/" target="_blank">Bihar Institute of Law – Patna</a></li>
+        <li><a href="https://gayacollegeoflaw.org/" target="_blank">Gaya College of Law – Gaya</a></li>
+        <li><a href="https://rscollegeoflaw.org/" target="_blank">R.S. College of Law – Nalanda</a></li>
+        <li><a href="https://vaishaliinstituteoflaw.org/" target="_blank">Vaishali Institute of Law – Vaishali</a></li>
+        <li><a href="https://amlcgaya.org/" target="_blank">A.M. Law College – Gaya</a></li>
+        <li><a href="https://amlcgaya.org/" target="_blank">Anugrah Memorial Law College – Gaya</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Pharmacy Colleges</h3>
+      <ul>
+        <li><a href="https://www.patnapharmacycollege.org/" target="_blank">Patna Pharmacy College – Patna</a></li>
+        <li><a href="https://bcp.edu.in/" target="_blank">Bihar College of Pharmacy – Patna</a></li>
+        <li><a href="https://akubihar.ac.in/" target="_blank">Aryabhatta Knowledge University (Pharmacy) – Patna</a></li>
+        <li><a href="https://royalpharmacycollege.org/" target="_blank">Royal College of Pharmacy – Begusarai</a></li>
+        <li><a href="https://chanakyapharmacycollege.com/" target="_blank">Chanakya College of Pharmacy & Medical Sciences – Bhojpur</a></li>
+        <li><a href="https://macp.edu.in/" target="_blank">Maulana Azad College of Pharmacy – Katihar</a></li>
+        <li><a href="https://gdmpc.org/" target="_blank">Ganga Devi Mahila Pharmacy College – Patna</a></li>
+        <li><a href="https://shivampharmacycollege.org/" target="_blank">Shivam College of Pharmacy – Gaya</a></li>
+        <li><a href="https://satyampharmacycollege.com/" target="_blank">Satyam College of Pharmacy – Patna</a></li>
+        <li><a href="https://mlipurnea.ac.in/" target="_blank">Millia Institute of Pharmacy – Purnea</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Arts & Science Colleges</h3>
+      <ul>
+        <li><a href="https://www.patnauniversity.ac.in/" target="_blank">Patna University – Patna</a></li>
+        <li><a href="https://www.magadhuniversity.ac.in/" target="_blank">Magadh University – Bodh Gaya</a></li>
+        <li><a href="https://lnmu.ac.in/" target="_blank">Lalit Narayan Mithila University – Darbhanga</a></li>
+        <li><a href="https://tmbuniv.ac.in/" target="_blank">Tilka Manjhi Bhagalpur University – Bhagalpur</a></li>
+        <li><a href="https://bncollegepatna.com/" target="_blank">B.N. College – Patna</a></li>
+        <li><a href="https://sciencecollegepatna.ac.in/" target="_blank">Science College – Patna</a></li>
+        <li><a href="https://cocaspatna.ac.in/" target="_blank">College of Commerce, Arts & Science – Patna</a></li>
+        <li><a href="https://rdsmuzaffarpur.org/" target="_blank">Ramdayalu Singh College – Muzaffarpur</a></li>
+        <li><a href="https://gdmc.ac.in/" target="_blank">Ganga Devi Mahila College – Patna</a></li>
+        <li><a href="https://rajendracollegechapra.org/" target="_blank">Rajendra College – Chapra</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <h1>🇮🇳 Top Colleges of Chhattisgarh</h1>
+
+  <div class="state-section">
+    <h2>Chhattisgarh</h2>
+
+    <div class="field-box">
+      <h3>Engineering & Technical Colleges</h3>
+      <ul>
+        <li><a href="https://nitrr.ac.in/" target="_blank">NIT Raipur – Raipur</a></li>
+        <li><a href="https://www.gecraipur.ac.in/" target="_blank">Government Engineering College – Raipur</a></li>
+        <li><a href="https://bitsdurg.ac.in/" target="_blank">Bhilai Institute of Technology – Durg</a></li>
+        <li><a href="https://gecbilaspur.ac.in/" target="_blank">Government Engineering College – Bilaspur</a></li>
+        <li><a href="https://csitdurg.ac.in/" target="_blank">CSIT – Durg</a></li>
+        <li><a href="https://rcet.ac.in/" target="_blank">Rungta College of Engineering and Technology – Bhilai</a></li>
+        <li><a href="https://kite.ac.in/" target="_blank">Kruti Institute of Technology and Engineering – Raipur</a></li>
+        <li><a href="https://cietraipur.ac.in/" target="_blank">Columbia Institute of Engineering and Technology – Raipur</a></li>
+        <li><a href="https://ssipmt.ac.in/" target="_blank">SSIPMT – Raipur</a></li>
+        <li><a href="https://srsit.ac.in/" target="_blank">Shri Rawatpura Sarkar Institute of Technology – Raipur</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Medical Colleges</h3>
+      <ul>
+        <li><a href="https://www.aiimsraipur.edu.in/" target="_blank">AIIMS – Raipur</a></li>
+        <li><a href="http://jlnmmc.org/" target="_blank">Pt. J.L.N. Memorial Medical College – Raipur</a></li>
+        <li><a href="https://www.cimsbilaspur.ac.in/" target="_blank">CIMS – Bilaspur</a></li>
+        <li><a href="https://lbkmjagdalpur.ac.in/" target="_blank">Late Baliram Kashyap Memorial GMC – Jagdalpur</a></li>
+        <li><a href="https://gmcambikapur.ac.in/" target="_blank">Government Medical College – Ambikapur</a></li>
+        <li><a href="https://gmcrngnd.ac.in/" target="_blank">Government Medical College – Rajnandgaon</a></li>
+        <li><a href="https://ssimsb.ac.in/" target="_blank">SSIMS – Bhilai</a></li>
+        <li><a href="https://www.aimsrcg.edu.in/" target="_blank">Apollo Institute of Medical Sciences – Raipur</a></li>
+        <li><a href="https://rimsraipur.ac.in/" target="_blank">RIMS – Raipur</a></li>
+        <li><a href="https://cvrims.ac.in/" target="_blank">Dr. C.V. Raman Institute of Medical Sciences – Bilaspur</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Law Colleges</h3>
+      <ul>
+        <li><a href="https://hnlu.ac.in/" target="_blank">HNLU – Raipur</a></li>
+        <li><a href="https://govtlawbilaspur.ac.in/" target="_blank">Government Law College – Bilaspur</a></li>
+        <li><a href="https://modi.ac.in/" target="_blank">K.K. Modi University (Law Faculty) – Durg</a></li>
+        <li><a href="https://durgamahavidyalaya.ac.in/" target="_blank">Durga Mahavidyalaya – Raipur</a></li>
+        <li><a href="https://matsuniversity.ac.in/law" target="_blank">MATS Law School – Raipur</a></li>
+        <li><a href="https://prsu.ac.in/" target="_blank">Pt. Ravishankar Shukla University (Law) – Raipur</a></li>
+        <li><a href="https://govtlawdurg.ac.in/" target="_blank">Government Law College – Durg</a></li>
+        <li><a href="https://govtlawambikapur.ac.in/" target="_blank">Government Law College – Ambikapur</a></li>
+        <li><a href="https://sslc.ac.in/" target="_blank">Shri Shankaracharya Law College – Bhilai</a></li>
+        <li><a href="https://isbm.ac.in/" target="_blank">ISBM University – School of Law – Gariaband</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Pharmacy Colleges</h3>
+      <ul>
+        <li><a href="https://cipraipur.ac.in/" target="_blank">Columbia Institute of Pharmacy – Raipur</a></li>
+        <li><a href="https://rcpsr.ac.in/" target="_blank">Rungta College of Pharmaceutical Sciences – Bhilai</a></li>
+        <li><a href="https://srsipk.ac.in/" target="_blank">Shri Rawatpura Sarkar Institute of Pharmacy – Kumhari</a></li>
+        <li><a href="https://chouksey.ac.in/" target="_blank">Chouksey Engineering College (Pharmacy) – Bilaspur</a></li>
+        <li><a href="https://matsuniversity.ac.in/pharmacy" target="_blank">MATS University (Pharmacy) – Raipur</a></li>
+        <li><a href="https://sanjeevanipharmacy.ac.in/" target="_blank">Sanjeevani College of Pharmaceutical Sciences – Bilaspur</a></li>
+        <li><a href="https://shivnathinstitute.ac.in/" target="_blank">Shivnath Institute of Pharmacy – Rajnandgaon</a></li>
+        <li><a href="https://ritee.ac.in/" target="_blank">RITEE College of Pharmacy – Raipur</a></li>
+        <li><a href="https://kite.ac.in/pharmacy" target="_blank">Kruti Institute of Pharmacy – Raipur</a></li>
+        <li><a href="https://nitrr.ac.in/pharmacy" target="_blank">RIT (Pharmacy Dept.) – Raipur</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Arts & Science Colleges</h3>
+      <ul>
+        <li><a href="https://prsu.ac.in/" target="_blank">Pt. Ravishankar Shukla University – Raipur</a></li>
+        <li><a href="https://vytcollege.ac.in/" target="_blank">Govt. V.Y.T. PG Autonomous College – Durg</a></li>
+        <li><a href="https://jycollege.ac.in/" target="_blank">Govt. J.Y. Chhattisgarh College – Raipur</a></li>
+        <li><a href="https://nagarjunacollege.ac.in/" target="_blank">Govt. Nagarjuna PG College – Raipur</a></li>
+        <li><a href="https://kalyanpgu.in/" target="_blank">Kalyan PG College – Bhilai</a></li>
+        <li><a href="https://stthomasbsp.ac.in/" target="_blank">St. Thomas College – Bhilai</a></li>
+        <li><a href="https://matsuniversity.ac.in/arts-science" target="_blank">MATS University (Arts & Sciences) – Raipur</a></li>
+        <li><a href="https://govtgirlsraipur.ac.in/" target="_blank">Govt. Girls PG College – Raipur</a></li>
+        <li><a href="https://govtpbsp.ac.in/" target="_blank">Govt. P.G. College – Bilaspur</a></li>
+        <li><a href="https://durgamahavidyalaya.ac.in/" target="_blank">Durga Mahavidyalaya – Raipur</a></li>
+      </ul>
+    </div>
+  </div>
+
+<h1>Top Collages In Goa</h1>
+<div class="field-box">
+      <h3>Law Colleges</h3>
+      <ul>
+        <li><a href="https://vmslc.ac.in/" target="_blank">V.M. Salgaocar College of Law – Miramar, Panaji</a></li>
+        <li><a href="https://grkarel.ac.in/" target="_blank">Govind Ramnath Kare College of Law – Margao</a></li>
+        <li><a href="https://unigoa.ac.in/" target="_blank">Goa University (Law Faculty) – Taleigao</a></li>
+        <li><a href="https://pesgoa.edu.in/" target="_blank">P.E.S. College of Law – Farmagudi</a></li>
+        <li><a href="https://vmslc.ac.in/" target="_blank">V.M. Salgaocar Law College (PG/LLM) – Panaji</a></li>
+        <li><a href="https://govtlawmanda.ac.in/" target="_blank">Government Law College (Evening) – Margao</a></li>
+        <li><a href="https://ismildainstitute.ac.in/" target="_blank">Ismilda Research and Training Institute – Panaji</a></li>
+        <li><a href="https://goalsla.gov.in/" target="_blank">Legal Aid Clinics – Goa State Legal Services Authority</a></li>
+        <li><a href="https://grkarel.ac.in/" target="_blank">G.R. Kare College (Internships) – South Goa</a></li>
+        <li><a href="https://unigoa.ac.in/" target="_blank">Law Extension Centers – Various</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Pharmacy Colleges</h3>
+      <ul>
+        <li><a href="https://gcp.goa.gov.in/" target="_blank">Goa College of Pharmacy – Panaji</a></li>
+        <li><a href="https://pesgoa.edu.in/pharmacy/" target="_blank">P.E.S. College of Pharmacy – Farmagudi</a></li>
+        <li><a href="https://gcap.goa.gov.in/" target="_blank">Goa College of Ayurvedic Pharmacy – Shiroda</a></li>
+        <li><a href="https://ritecollege.ac.in/" target="_blank">Rite College of Pharmacy – Margao</a></li>
+        <li><a href="https://mandrepharmacy.org/" target="_blank">Mandre College of Pharmacy – Mandrem</a></li>
+        <li><a href="https://srip.ac.in/" target="_blank">Shree Rayeshwar Institute of Pharmacy – Shiroda</a></li>
+        <li><a href="https://rpes.ac.in/" target="_blank">Raghunath Pharmacy College (RPES) – Ponda</a></li>
+        <li><a href="https://unigoa.ac.in/" target="_blank">Goa University (Pharmaceutical Sciences) – Taleigao</a></li>
+        <li><a href="#" target="_blank">Sharada Mandir Institute of Pharmacy – Panaji</a></li>
+        <li><a href="#" target="_blank">Padmashree Group of Institutions (Learning Centers)</a></li>
+      </ul>
+    </div>
+
+    <div class="field-box">
+      <h3>Arts, Science & Commerce Colleges</h3>
+      <ul>
+        <li><a href="https://unigoa.ac.in/" target="_blank">Goa University – Taleigao Plateau</a></li>
+        <li><a href="https://dempo.ac.in/" target="_blank">Dempo College of Commerce and Economics – Panaji</a></li>
+        <li><a href="https://sxcc.ac.in/" target="_blank">St. Xavier’s College – Mapusa</a></li>
+        <li><a href="https://dmm.edu.in/" target="_blank">Dnyanprassarak Mandal’s College – Assagao</a></li>
+        <li><a href="https://ssdempo.ac.in/" target="_blank">S.S. Dempo College of Commerce and Economics – Panaji</a></li>
+        <li><a href="https://rosaryna.velim.ac.in/" target="_blank">Rosary College of Commerce and Arts – Navelim</a></li>
+        <li><a href="https://carmelcollege.ac.in/" target="_blank">Carmel College for Women – Nuvem</a></li>
+        <li><a href="https://mesvasco.org/" target="_blank">MES College of Arts and Commerce – Vasco da Gama</a></li>
+        <li><a href="https://nzcc.ac.in/" target="_blank">Narayan Zantye College of Commerce – Bicholim</a></li>
+        <li><a href="https://pesgoa.edu.in/arts-science/" target="_blank">P.E.S. College of Arts and Science – Farmagudi</a></li>
+      </ul>
+    </div>
+
+    <h1>🇮🇳 Top Colleges of Gujarat</h1>
+
+    <div class="state-section">
+      <h2>Gujarat</h2>
+  
+      <div class="field-box">
+        <h3>Engineering & Technical Colleges</h3>
+        <ul>
+          <li><a href="https://www.iitgn.ac.in/" target="_blank">IIT Gandhinagar – Gandhinagar</a></li>
+          <li><a href="https://www.svnit.ac.in/" target="_blank">SVNIT – Surat</a></li>
+          <li><a href="https://www.daiict.ac.in/" target="_blank">DAIICT – Gandhinagar</a></li>
+          <li><a href="https://www.nirmauni.ac.in/" target="_blank">Nirma University – Institute of Technology – Ahmedabad</a></li>
+          <li><a href="https://www.pdpu.ac.in/" target="_blank">PDEU – Gandhinagar</a></li>
+          <li><a href="https://vgecg.ac.in/" target="_blank">Vishwakarma Government Engineering College – Ahmedabad</a></li>
+          <li><a href="https://ldce.ac.in/" target="_blank">L.D. College of Engineering – Ahmedabad</a></li>
+          <li><a href="https://www.gecrj.ac.in/" target="_blank">Government Engineering College – Rajkot</a></li>
+          <li><a href="https://bvmengineering.ac.in/" target="_blank">BVM – Vallabh Vidyanagar</a></li>
+          <li><a href="https://iitram.ac.in/" target="_blank">IITRAM – Ahmedabad</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Medical Colleges</h3>
+        <ul>
+          <li><a href="https://bjmc.org/" target="_blank">B.J. Medical College – Ahmedabad</a></li>
+          <li><a href="https://smcsurat.ac.in/" target="_blank">Government Medical College – Surat</a></li>
+          <li><a href="https://pdumcrajkot.org/" target="_blank">PDUMC – Rajkot</a></li>
+          <li><a href="https://mpsmcjamnagar.ac.in/" target="_blank">M.P. Shah GMC – Jamnagar</a></li>
+          <li><a href="https://gmersgandhinagar.in/" target="_blank">GMERS – Gandhinagar</a></li>
+          <li><a href="https://gmersvadodara.in/" target="_blank">GMERS – Vadodara</a></li>
+          <li><a href="https://pramukhswami.org/" target="_blank">Pramukhswami Medical College – Karamsad</a></li>
+          <li><a href="https://www.gcsmedicalcollege.org/" target="_blank">GCS Medical College & Hospital – Ahmedabad</a></li>
+          <li><a href="https://mkshahmedicalcollege.org/" target="_blank">M.K. Shah Medical College – Ahmedabad</a></li>
+          <li><a href="https://mpgov.gov.in/" target="_blank">Shri M.P. Patel GMC – Himatnagar</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Law Colleges</h3>
+        <ul>
+          <li><a href="https://gnlu.ac.in/" target="_blank">GNLU – Gandhinagar</a></li>
+          <li><a href="https://journals.nirmauni.ac.in/" target="_blank">Nirma University – Institute of Law – Ahmedabad</a></li>
+          <li><a href="https://www.msuniv.ac.in/" target="_blank">MSU Law Faculty – Vadodara</a></li>
+          <li><a href="https://gujaratuniversity.ac.in/" target="_blank">Gujarat University – School of Law – Ahmedabad</a></li>
+          <li><a href="https://glslaw.ac.in/" target="_blank">GLS Law College – Ahmedabad</a></li>
+          <li><a href="https://siddharthlawcollege.in/" target="_blank">Siddharth Law College – Gandhinagar</a></li>
+          <li><a href="https://maneklal.ac.in/" target="_blank">Maneklal Nanavati Law College – Ahmedabad</a></li>
+          <li><a href="https://sls.ac.in/" target="_blank">Sir L.A. Shah Law College – Ahmedabad</a></li>
+          <li><a href="https://saurashtrau.ac.in/" target="_blank">Saurashtra University Law Dept. – Rajkot</a></li>
+          <li><a href="https://vnsgu.ac.in/" target="_blank">VNSGU Law Dept. – Surat</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Pharmacy Colleges</h3>
+        <ul>
+          <li><a href="https://lmcp.ac.in/" target="_blank">LM College of Pharmacy – Ahmedabad</a></li>
+          <li><a href="https://nirmauni.ac.in/pharmacy" target="_blank">Nirma University – Institute of Pharmacy – Ahmedabad</a></li>
+          <li><a href="https://bkmpcrajkot.org/" target="_blank">B.K. Mody Government Pharmacy College – Rajkot</a></li>
+          <li><a href="https://dhanvantary.co.in/" target="_blank">Shree Dhanvantary Pharmacy College – Kim, Surat</a></li>
+          <li><a href="https://msubarodapharmacy.ac.in/" target="_blank">MSU Pharmacy Dept. – Vadodara</a></li>
+          <li><a href="https://arihant.edu.in/" target="_blank">Arihant School of Pharmacy – Gandhinagar</a></li>
+          <li><a href="https://barodapc.ac.in/" target="_blank">Baroda College of Pharmacy – Vadodara</a></li>
+          <li><a href="https://kbiper.ac.in/" target="_blank">KBIPER – Gandhinagar</a></li>
+          <li><a href="https://sigma.ac.in/" target="_blank">Sigma Institute of Pharmacy – Vadodara</a></li>
+          <li><a href="https://nootanpharmacy.org/" target="_blank">Nootan Pharmacy College – Visnagar</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Arts, Science & Commerce Colleges</h3>
+        <ul>
+          <li><a href="https://msubcd.ac.in/" target="_blank">MSU – Vadodara</a></li>
+          <li><a href="https://sxca.ac.in/" target="_blank">St. Xavier’s College – Ahmedabad</a></li>
+          <li><a href="https://gujaratuniversity.ac.in/" target="_blank">Gujarat University – Sciences & Arts – Ahmedabad</a></li>
+          <li><a href="https://hlcollege.ac.in/" target="_blank">HL College of Commerce – Ahmedabad</a></li>
+          <li><a href="https://christcollege.ac.in/" target="_blank">Christ College – Rajkot</a></li>
+          <li><a href="https://navrachana.ac.in/" target="_blank">Navrachana University – Vadodara</a></li>
+          <li><a href="https://pdpu.ac.in/" target="_blank">PDPU – School of Liberal Studies – Gandhinagar</a></li>
+          <li><a href="https://spuvvn.edu.in/" target="_blank">Sardar Patel University – Vallabh Vidyanagar</a></li>
+          <li><a href="https://vidyapith.org/" target="_blank">Gujarat Vidyapith – Ahmedabad</a></li>
+          <li><a href="https://jjcollege.ac.in/" target="_blank">J & J College of Science – Nadiad</a></li>
+        </ul>
+      </div>
+  
+    </div>
+    <h1>🇮🇳 Top Colleges of Haryana</h1>
+
+    <div class="state-section">
+      <h2>Haryana</h2>
+  
+      <div class="field-box">
+        <h3>Engineering & Technical Colleges</h3>
+        <ul>
+          <li><a href="https://nitkkr.ac.in/" target="_blank">National Institute of Technology – Kurukshetra</a></li>
+          <li><a href="https://www.iiitsonepat.ac.in/" target="_blank">Indian Institute of Information Technology – Sonepat</a></li>
+          <li><a href="https://www.ymcaust.ac.in/" target="_blank">YMCA University of Science and Technology – Faridabad</a></li>
+          <li><a href="https://dcrustm.ac.in/" target="_blank">DCRUST – Murthal</a></li>
+          <li><a href="https://gjusportal.org/" target="_blank">Guru Jambheshwar University – Hisar</a></li>
+          <li><a href="https://bmumuil.ac.in/" target="_blank">BML Munjal University – Gurugram</a></li>
+          <li><a href="https://manavrachna.edu.in/" target="_blank">MRIIRS – Faridabad</a></li>
+          <li><a href="https://www.amity.edu/haryana/" target="_blank">Amity University Haryana – Gurugram</a></li>
+          <li><a href="https://www.srmuniversity.ac.in/university/sonepat/" target="_blank">SRM University – Sonepat</a></li>
+          <li><a href="https://www.northcap.ac.in/" target="_blank">The NorthCap University – Gurugram</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Medical Colleges</h3>
+        <ul>
+          <li><a href="https://pgimsrohtak.ac.in/" target="_blank">PGIMS Rohtak – Rohtak</a></li>
+          <li><a href="https://kcgmc.ac.in/" target="_blank">Kalpana Chawla GMC – Karnal</a></li>
+          <li><a href="https://www.agrasenmedicalcollege.com/" target="_blank">Maharaja Agrasen Medical College – Hisar</a></li>
+          <li><a href="https://bpsgmcsonepat.ac.in/" target="_blank">BPS GMC for Women – Sonepat</a></li>
+          <li><a href="https://www.esicmedicalcollegeh.com/" target="_blank">ESIC Medical College – Faridabad</a></li>
+          <li><a href="https://shkmgu.ac.in/" target="_blank">Shaheed Hasan Khan Mewati GMC – Nuh</a></li>
+          <li><a href="https://www.sgtuniversity.edu.in/medical-college" target="_blank">SGT Medical College – Gurugram</a></li>
+          <li><a href="https://adeshmedcollege.com/" target="_blank">Adesh Medical College – Ambala</a></li>
+          <li><a href="https://www.wcmcjhajjar.com/" target="_blank">World College of Medical Sciences – Jhajjar</a></li>
+          <li><a href="https://ncmchpanipat.ac.in/" target="_blank">NC Medical College & Hospital – Panipat</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Law Colleges</h3>
+        <ul>
+          <li><a href="https://rsnlu.ac.in/" target="_blank">RSNLU – Rai, Sonepat</a></li>
+          <li><a href="https://kuk.ac.in/?q=faculty-law" target="_blank">Faculty of Law, KU – Kurukshetra</a></li>
+          <li><a href="https://www.mdu.ac.in/" target="_blank">Faculty of Law, MDU – Rohtak</a></li>
+          <li><a href="https://ilrfaridabad.com/" target="_blank">Institute of Law and Research – Faridabad</a></li>
+          <li><a href="https://geetalawpanipat.com/" target="_blank">Geeta Institute of Law – Panipat</a></li>
+          <li><a href="https://www.jagannathuniversityncr.edu.in/" target="_blank">JNU NCR Law School – Bahadurgarh</a></li>
+          <li><a href="https://bmllaw.bmu.edu.in/" target="_blank">BML Munjal Law School – Gurugram</a></li>
+          <li><a href="https://www.amity.edu/haryana/" target="_blank">Amity Law School – Gurugram</a></li>
+          <li><a href="https://jgu.edu.in/" target="_blank">OP Jindal Global Law School – Sonepat</a></li>
+          <li><a href="https://www.icfaiharyana.org/" target="_blank">ICFAI Law School – Hisar</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Pharmacy Colleges</h3>
+        <ul>
+          <li><a href="https://www.mdurohtak.ac.in/" target="_blank">Department of Pharmaceutical Sciences, MDU – Rohtak</a></li>
+          <li><a href="https://jantacollege.org/" target="_blank">Janta College of Pharmacy – Kaithal</a></li>
+          <li><a href="https://ramgopalpharmacy.ac.in/" target="_blank">Ram Gopal College of Pharmacy – Gurugram</a></li>
+          <li><a href="https://hinducollege.ac.in/" target="_blank">Hindu College of Pharmacy – Sonipat</a></li>
+          <li><a href="https://gurugramuniversity.ac.in/" target="_blank">Gurugram University Pharmacy Dept. – Gurugram</a></li>
+          <li><a href="https://kuk.ac.in/?q=pharmacy" target="_blank">Kurukshetra University Pharma Sciences – Kurukshetra</a></li>
+          <li><a href="https://rpspharmacy.in/" target="_blank">RPS College of Pharmacy – Mahendergarh</a></li>
+          <li><a href="https://www.sgtuniversity.edu.in/pharmacy" target="_blank">SGT College of Pharmacy – Gurugram</a></li>
+          <li><a href="https://bharatpharmacy.ac.in/" target="_blank">Bharat Institute of Pharmacy – Sonepat</a></li>
+          <li><a href="https://pdmdaman.com/" target="_blank">PDM College of Pharmacy – Bahadurgarh</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Arts, Science & Commerce Colleges</h3>
+        <ul>
+          <li><a href="https://www.mdu.ac.in/" target="_blank">Maharshi Dayanand University – Rohtak</a></li>
+          <li><a href="https://kuk.ac.in/" target="_blank">Kurukshetra University – Kurukshetra</a></li>
+          <li><a href="https://www.jcboseust.ac.in/" target="_blank">J.C. Bose University of Science & Technology – Faridabad</a></li>
+          <li><a href="https://www.crsu.ac.in/" target="_blank">Chaudhary Ranbir Singh University – Jind</a></li>
+          <li><a href="https://bpswomenuniversity.org/" target="_blank">BPS Mahila Vishwavidyalaya – Khanpur Kalan</a></li>
+          <li><a href="https://davcfbd.edu.in/" target="_blank">DAV College – Faridabad</a></li>
+          <li><a href="https://kanyakarnal.ac.in/" target="_blank">Kanya Mahavidyalaya – Karnal</a></li>
+          <li><a href="https://drgc.ac.in/" target="_blank">Dronacharya Government College – Gurugram</a></li>
+          <li><a href="https://gchisar.ac.in/" target="_blank">Government College – Hisar</a></li>
+          <li><a href="https://aryacollege.in/" target="_blank">Arya PG College – Panipat</a></li>
+        </ul>
+      </div>
+    </div>
+    <h1>🇮🇳 Top Colleges of Himachal Pradesh</h1>
+    <div class="state-section">
+      <h2>Himachal Pradesh</h2>
+  
+      <div class="field-box">
+        <h3>Engineering & Technology</h3>
+        <ul>
+          <li><a href="https://nith.ac.in/" target="_blank">NIT Hamirpur – Hamirpur</a></li>
+          <li><a href="https://iitmandi.ac.in/" target="_blank">IIT Mandi – Mandi</a></li>
+          <li><a href="https://jngesc.ac.in/" target="_blank">Jawaharlal Nehru Government Engineering College – Sundernagar</a></li>
+          <li><a href="https://himtu.ac.in/" target="_blank">University Institute of Technology, HPU – Shimla</a></li>
+          <li><a href="https://abvgiet.ac.in/" target="_blank">Atal Bihari Vajpayee GIET – Pragatinagar</a></li>
+          <li><a href="https://bahrauniversity.edu.in/" target="_blank">Bahra University – School of Engineering – Waknaghat</a></li>
+          <li><a href="https://juit.ac.in/" target="_blank">Jaypee University of Information Technology – Solan</a></li>
+          <li><a href="https://shooliniuniversity.com/" target="_blank">Shoolini University – Engineering – Solan</a></li>
+          <li><a href="https://hiet.org.in/" target="_blank">Himachal Institute of Engineering & Technology – Shahpur</a></li>
+          <li><a href="https://greenhills.ac.in/" target="_blank">Green Hills Engineering College – Solan</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Medical & Health Sciences</h3>
+        <ul>
+          <li><a href="https://www.igmcshimla.org/" target="_blank">Indira Gandhi Medical College – Shimla</a></li>
+          <li><a href="https://drpgmc.hp.gov.in/" target="_blank">Dr. Rajendra Prasad Govt. Medical College – Kangra</a></li>
+          <li><a href="https://jkp.gvmc.ac.in/" target="_blank">Dr. Y.S. Parmar Govt. Medical College – Nahan</a></li>
+          <li><a href="https://www.rkgmch.ac.in/" target="_blank">Dr. Radhakrishnan Govt. Medical College – Hamirpur</a></li>
+          <li><a href="https://www.pjngmc.ac.in/" target="_blank">Pt. Jawahar Lal Nehru Govt. Medical College – Chamba</a></li>
+          <li><a href="https://himachaldentalcollege.org/" target="_blank">Himachal Dental College – Sundernagar</a></li>
+          <li><a href="https://shooliniuniversity.com/" target="_blank">Shoolini University – Pharmaceutical & Medical Sciences</a></li>
+          <li><a href="https://abhilashiuniversity.ac.in/" target="_blank">Abhilashi Ayurvedic College – Mandi</a></li>
+          <li><a href="https://www.mmu.ac.in/" target="_blank">Maharishi Markandeshwar University – Medical College – Solan</a></li>
+          <li><a href="https://akal.ac.in/" target="_blank">Akal College of Nursing – Sirmaur</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Law</h3>
+        <ul>
+          <li><a href="https://hpnlu.ac.in/" target="_blank">HP National Law University – Shimla</a></li>
+          <li><a href="https://hpuniv.ac.in/" target="_blank">HP University – Law Faculty – Shimla</a></li>
+          <li><a href="https://cuhimachal.ac.in/" target="_blank">Central University of HP – Law Dept. – Dharamshala</a></li>
+          <li><a href="https://bahrauniversity.edu.in/" target="_blank">Bahra University – School of Law – Solan</a></li>
+          <li><a href="https://www.icfaiuniversity.in/hp/" target="_blank">ICFAI University – Law Faculty – Baddi</a></li>
+          <li><a href="https://abhilashiuniversity.ac.in/" target="_blank">Abhilashi University – Legal Studies – Mandi</a></li>
+          <li><a href="https://shooliniuniversity.com/" target="_blank">Shoolini University – Law Programs – Solan</a></li>
+          <li><a href="https://arniuniversity.ac.in/" target="_blank">Arni University – Law Dept. – Kangra</a></li>
+          <li><a href="https://www.iecuniversity.ac.in/" target="_blank">IEC University – Law Faculty – Baddi</a></li>
+          <li><a href="https://careerpoint.ac.in/" target="_blank">Career Point University – Legal Studies – Hamirpur</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Pharmacy</h3>
+        <ul>
+          <li><a href="https://hiptb.ac.in/" target="_blank">Himachal Institute of Pharmacy – Paonta Sahib</a></li>
+          <li><a href="https://shooliniuniversity.com/" target="_blank">Shoolini University – Pharmacy – Solan</a></li>
+          <li><a href="https://abhilashiuniversity.ac.in/" target="_blank">Abhilashi College of Pharmacy – Mandi</a></li>
+          <li><a href="https://baddiuniversity.org/" target="_blank">Baddi University – Pharmacy Dept. – Baddi</a></li>
+          <li><a href="https://lrir.ac.in/" target="_blank">LR Institute of Pharmacy – Solan</a></li>
+          <li><a href="https://rimtcollege.org/" target="_blank">RIMT College of Pharmacy – Kangra</a></li>
+          <li><a href="https://sripharmacy.in/" target="_blank">Sri Sai College of Pharmacy – Badhani</a></li>
+          <li><a href="https://hpc.ac.in/" target="_blank">Himachal Pharmacy College – Nalagarh</a></li>
+          <li><a href="https://bhojiapharmacy.ac.in/" target="_blank">Bhojia Institute of Pharmacy – Baddi</a></li>
+          <li><a href="https://polytechnic.hp.gov.in/" target="_blank">Govt. Polytechnic Pharmacy College – Rohru</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Arts, Science & Commerce</h3>
+        <ul>
+          <li><a href="https://hpuniv.ac.in/" target="_blank">HP University – Shimla</a></li>
+          <li><a href="https://gdcdmr.ac.in/" target="_blank">Govt. Degree College – Dharamshala</a></li>
+          <li><a href="https://cuhimachal.ac.in/" target="_blank">Central University of HP – Dharamshala</a></li>
+          <li><a href="https://stbedesshimla.com/" target="_blank">St. Bede’s College (Women) – Shimla</a></li>
+          <li><a href="https://rkms.ac.in/" target="_blank">Rajkiya Kanya Mahavidyalaya – Shimla</a></li>
+          <li><a href="https://gdcsanjauli.ac.in/" target="_blank">Govt. College Sanjauli – Shimla</a></li>
+          <li><a href="https://mlsm.ac.in/" target="_blank">MLSM College – Sundernagar</a></li>
+          <li><a href="https://govtcollege.solan.ac.in/" target="_blank">Government College – Solan</a></li>
+          <li><a href="https://gc.kullu.ac.in/" target="_blank">Government College – Kullu</a></li>
+          <li><a href="https://sidhanth.ac.in/" target="_blank">Sidharth Government College – Nadaun</a></li>
+        </ul>
+      </div>
+    </div>
+  
+    <h1>🇮🇳 Top Colleges of Jharkhand</h1>
+    <div class="state-section">
+      <h2>Jharkhand</h2>
+  
+      <div class="field-box">
+        <h3>Engineering & Technology</h3>
+        <ul>
+          <li><a href="https://www.iitism.ac.in/" target="_blank">IIT (ISM) Dhanbad – Dhanbad</a></li>
+          <li><a href="https://www.nits.ac.in/" target="_blank">NIT Jamshedpur – Jamshedpur</a></li>
+          <li><a href="https://www.bitmesra.ac.in/" target="_blank">BIT Mesra – Ranchi</a></li>
+          <li><a href="https://www.cambridgern.in/" target="_blank">Cambridge Institute of Technology – Ranchi</a></li>
+          <li><a href="https://vbu.ac.in/" target="_blank">University College of Engineering & Technology, VBU – Hazaribagh</a></li>
+          <li><a href="https://gnit.ac.in/" target="_blank">Guru Nanak Institute of Technology – Bokaro</a></li>
+          <li><a href="https://nsibm.ac.in/" target="_blank">Netaji Subhas Institute of Business Management – Jamshedpur</a></li>
+          <li><a href="https://kcollege-dhanbad.com/" target="_blank">KK College of Engineering & Management – Dhanbad</a></li>
+          <li><a href="https://ramgovindinstitute.ac.in/" target="_blank">Ramgovind Institute of Technology – Koderma</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Medical & Health Sciences</h3>
+        <ul>
+          <li><a href="https://aiimsranchi.edu.in/" target="_blank">AIIMS – Ranchi</a></li>
+          <li><a href="https://www.rmshospital.org/" target="_blank">Rajendra Institute of Medical Sciences – Ranchi</a></li>
+          <li><a href="https://www.mgmmedicalcollegejamshedpur.com/" target="_blank">Mahatma Gandhi Memorial Medical College – Jamshedpur</a></li>
+          <li><a href="https://pmchdhanbad.ac.in/" target="_blank">Patliputra Medical College & Hospital – Dhanbad</a></li>
+          <li><a href="https://palamumedicalcollege.ac.in/" target="_blank">Palamu Medical College – Medininagar</a></li>
+          <li><a href="https://www.hazaribagh.gov.in/health" target="_blank">Sadar Hospital (DNB) – Hazaribagh</a></li>
+          <li><a href="https://rinpas.org/" target="_blank">RINPAS – Ranchi</a></li>
+          <li><a href="https://kantidevimedicalcollege.ac.in/" target="_blank">Kanti Devi Medical College & Hospital – Ranchi</a></li>
+          <li><a href="https://florencencollege.ac.in/" target="_blank">Florence College of Nursing – Ranchi</a></li>
+          <li><a href="https://vandentalcollege.org/" target="_blank">Vananchal Dental College – Garhwa</a></li>
+          <li><a href="https://jatiyaayurvedic.org/" target="_blank">Jharkhand Ayurvedic Medical College – Lohardaga</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Law</h3>
+        <ul>
+          <li><a href="https://chotanagpurlawcollege.ac.in/" target="_blank">Chotanagpur Law College – Ranchi</a></li>
+          <li><a href="https://ranchiuniversity.ac.in/" target="_blank">Ranchi University – Faculty of Law</a></li>
+          <li><a href="https://jclcjamshedpur.ac.in/" target="_blank">Jamshedpur Co-operative Law College</a></li>
+          <li><a href="https://rglawcollege.ac.in/" target="_blank">Radha Govind Law College – Ramgarh</a></li>
+          <li><a href="https://birsainstitute.ac.in/" target="_blank">Birsa Institute of Law – Khunti</a></li>
+          <li><a href="https://lawcollege.deoghar.ac.in/" target="_blank">Law College Deoghar</a></li>
+          <li><a href="https://bscollege.org/" target="_blank">B.S. College – Law Dept. – Lohardaga</a></li>
+          <li><a href="https://vbu.ac.in/" target="_blank">VBU – Law College – Hazaribagh</a></li>
+          <li><a href="https://yslawcollege.ac.in/" target="_blank">Y.S. Law College – Dhanbad</a></li>
+          <li><a href="https://gandhilawcollege.ac.in/" target="_blank">Gandhi Law College – Bokaro</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Pharmacy</h3>
+        <ul>
+          <li><a href="https://bitmesra.ac.in/" target="_blank">BIT Mesra – Pharmacy Dept. – Ranchi</a></li>
+          <li><a href="https://jru.edu.in/" target="_blank">Jharkhand Rai University – Pharmacy – Ranchi</a></li>
+          <li><a href="https://ranchicop.ac.in/" target="_blank">Ranchi College of Pharmacy – Ranchi</a></li>
+          <li><a href="https://sainathuniversity.ac.in/" target="_blank">Sai Nath University – Pharmacy – Ranchi</a></li>
+          <li><a href="https://nsu.ac.in/" target="_blank">Netaji Subhas University – Pharmacy – Jamshedpur</a></li>
+          <li><a href="https://radragovindpharmacy.ac.in/" target="_blank">Radha Govind Institute of Pharmacy – Ramgarh</a></li>
+          <li><a href="https://gyanjyoticopharma.ac.in/" target="_blank">Gyan Jyoti College of Pharmacy – Ranchi</a></li>
+          <li><a href="https://ramgovindinstitute.ac.in/" target="_blank">Ram Govind College of Pharmacy – Koderma</a></li>
+          <li><a href="https://vbu.ac.in/" target="_blank">VBU – Pharmacy Dept. – Hazaribagh</a></li>
+          <li><a href="https://cambridgepharmacy.ac.in/" target="_blank">Cambridge College of Pharmacy – Ranchi</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Arts, Science & Commerce</h3>
+        <ul>
+          <li><a href="https://stxaviersranchi.ac.in/" target="_blank">St. Xavier’s College – Ranchi</a></li>
+          <li><a href="https://ranchiuniversity.ac.in/" target="_blank">Ranchi University – Ranchi</a></li>
+          <li><a href="https://vbu.ac.in/" target="_blank">Vinoba Bhave University – Hazaribagh</a></li>
+          <li><a href="https://jwomensjamshedpur.ac.in/" target="_blank">Jamshedpur Women’s College</a></li>
+          <li><a href="https://doranda.org/" target="_blank">Doranda College – Ranchi</a></li>
+          <li><a href="https://marwaricollege.ac.in/" target="_blank">Marwari College – Ranchi</a></li>
+          <li><a href="https://gossner.edu.in/" target="_blank">Gossner College – Ranchi</a></li>
+          <li><a href="https://kkmcollegepakur.ac.in/" target="_blank">K.K.M. College – Pakur</a></li>
+          <li><a href="https://coopcollegejsr.ac.in/" target="_blank">Co-operative College – Jamshedpur</a></li>
+          <li><a href="https://ssmcorranchi.ac.in/" target="_blank">S.S. Memorial College – Ranchi</a></li>
+        </ul>
+      </div>
+  
+    </div>
+
+
+    <div class="state-section">
+      <h2>Kerala</h2>
+  
+      <div class="field-box">
+        <h3>Engineering</h3>
+        <ul>
+          <li><a href="https://www.iist.ac.in" target="_blank">Indian Institute of Space Science and Technology (IIST)</a></li>
+          <li><a href="https://cet.ac.in" target="_blank">College of Engineering Trivandrum (CET)</a></li>
+          <li><a href="https://www.nitc.ac.in" target="_blank">NIT Calicut</a></li>
+          <li><a href="https://www.mec.ac.in" target="_blank">Model Engineering College, Kochi</a></li>
+          <li><a href="https://gecskp.ac.in" target="_blank">Government Engineering College, Sreekrishnapuram</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Medical</h3>
+        <ul>
+          <li><a href="http://www.tmc.kerala.gov.in" target="_blank">Trivandrum Medical College</a></li>
+          <li><a href="http://amcsfnck.com/amrita-institute-of-medical-sciences-kochi/" target="_blank">Amrita Institute of Medical Sciences, Kochi</a></li>
+          <li><a href="http://www.calicutmedicalcollege.ac.in" target="_blank">Calicut Medical College</a></li>
+          <li><a href="https://aims.bharathuniv.ac.in" target="_blank">Azeezia Medical College</a></li>
+          <li><a href="https://www.kannurmedicalcollege.ac.in" target="_blank">Kannur Medical College</a></li>
+        </ul>
+      </div>
+    </div>
+  
+    <div class="state-section">
+      <h2>Madhya Pradesh</h2>
+  
+      <div class="field-box">
+        <h3>Engineering</h3>
+        <ul>
+          <li><a href="https://www.sgsits.ac.in" target="_blank">SGSITS, Indore</a></li>
+          <li><a href="https://www.sistec.ac.in" target="_blank">SISTec, Bhopal</a></li>
+          <li><a href="https://www.manit.ac.in" target="_blank">MANIT, Bhopal (NIT)</a></li>
+          <li><a href="https://www.ietdavv.edu.in" target="_blank">IET DAVV, Indore</a></li>
+          <li><a href="https://www.lnct.ac.in" target="_blank">LNCT, Bhopal</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>Medical</h3>
+        <ul>
+          <li><a href="https://www.mgmmcindore.in" target="_blank">Mahatma Gandhi Memorial Medical College, Indore</a></li>
+          <li><a href="https://www.gmcbhopal.net" target="_blank">Gandhi Medical College, Bhopal</a></li>
+          <li><a href="https://www.nmcbhopal.edu.in" target="_blank">Netaji Subhash Chandra Bose Medical College, Jabalpur</a></li>
+          <li><a href="https://www.indexgroup.co.in/medical/" target="_blank">Index Medical College, Indore</a></li>
+          <li><a href="https://www.lnmc.edu.in" target="_blank">LN Medical College, Bhopal</a></li>
+        </ul>
+      </div>
+    </div>
+    <h1>Madhya Pradesh</h1>
+
+    <div class="state-section">
+      
+  
+      <div class="field-box">
+        <h3>🛠️ Engineering Colleges</h3>
+        <ul>
+          <li><a href="https://www.iiti.ac.in/" target="_blank">IIT Indore</a></li>
+          <li><a href="https://www.manit.ac.in/" target="_blank">MANIT Bhopal</a></li>
+          <li><a href="https://www.iiitdmj.ac.in/" target="_blank">IIITDM Jabalpur</a></li>
+          <li><a href="https://www.iiitm.ac.in/" target="_blank">ABV-IIITM Gwalior</a></li>
+          <li><a href="https://www.sgsits.ac.in/" target="_blank">SGSITS Indore</a></li>
+          <li><a href="https://lnct.ac.in/" target="_blank">LNCT Bhopal</a></li>
+          <li><a href="https://www.amity.edu/gwalior/" target="_blank">Amity University Gwalior</a></li>
+          <li><a href="https://rntu.ac.in/" target="_blank">Rabindranath Tagore University</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>🩺 Medical Colleges</h3>
+        <ul>
+          <li><a href="https://www.aiimsbhopal.edu.in/" target="_blank">AIIMS Bhopal</a></li>
+          <li><a href="https://www.gmcbhopal.net/" target="_blank">Gandhi Medical College Bhopal</a></li>
+          <li><a href="https://www.mgmmcindore.in/" target="_blank">MGM Medical College Indore</a></li>
+          <li><a href="http://www.nscbmc.ac.in/" target="_blank">NSCB Medical College Jabalpur</a></li>
+          <li><a href="http://www.grmcgwalior.org/" target="_blank">GRMC Gwalior</a></li>
+          <li><a href="http://bmcsagar.edu.in/" target="_blank">Bundelkhand Medical College Sagar</a></li>
+          <li><a href="http://www.ssmcrewa.com/" target="_blank">Shyam Shah Medical College Rewa</a></li>
+          <li><a href="https://www.medicaleducation.mp.gov.in/" target="_blank">Government Medical College Ratlam</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>💊 Pharmacy Colleges</h3>
+        <ul>
+          <li><a href="http://www.dhsgsu.edu.in/" target="_blank">Dr. Harisingh Gour University</a></li>
+          <li><a href="https://www.dauniv.ac.in/" target="_blank">Institute of Pharmaceutical Sciences Indore</a></li>
+          <li><a href="https://ocpbhopal.com/" target="_blank">Oriental College of Pharmacy Bhopal</a></li>
+          <li><a href="https://rkdf.ac.in/" target="_blank">RKDF University Bhopal</a></li>
+          <li><a href="https://www.bansalpharmacy.com/" target="_blank">Bansal College of Pharmacy</a></li>
+          <li><a href="https://www.bubhopal.ac.in/" target="_blank">Barkatullah University Bhopal</a></li>
+          <li><a href="https://brncp.org/" target="_blank">BR Nahata College of Pharmacy</a></li>
+          <li><a href="https://www.cdgi.edu.in/pharmacy/" target="_blank">Chameli Devi Institute of Pharmacy</a></li>
+        </ul>
+      </div>
+  
+      <div class="field-box">
+        <h3>🎨 Arts/Science/Commerce Colleges</h3>
+        <ul>
+          <li><a href="https://www.bsssbhopal.edu.in/" target="_blank">BSSS Bhopal</a></li>
+          <li><a href="https://staloysiuscollege.ac.in/" target="_blank">St. Aloysius' College Jabalpur</a></li>
+          <li><a href="https://www.jlu.edu.in/" target="_blank">Jagran Lakecity University</a></li>
+          <li><a href="https://www.dauniv.ac.in/" target="_blank">Devi Ahilya Vishwavidyalaya Indore</a></li>
+          <li><a href="https://mchhatrasaluniversity.com/" target="_blank">Maharaja Chhatrasal Bundelkhand University</a></li>
+          <li><a href="#" target="_blank">Govt. Arts & Commerce College Indore</a></li>
+          <li><a href="#" target="_blank">Govindram Seksaria Science College Jabalpur</a></li>
+          <li><a href="https://collegeholkar.org/" target="_blank">Holkar Science College Indore</a></li>
+        </ul>
+      </div>
+    </div>
+
+
+
+</body>
+</html>

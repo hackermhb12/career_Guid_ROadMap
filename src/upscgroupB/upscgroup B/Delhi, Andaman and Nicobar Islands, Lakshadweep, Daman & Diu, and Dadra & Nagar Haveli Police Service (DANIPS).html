@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Career Roadmap: DANIPS (Delhi, Andaman & Nicobar Islands, Lakshadweep, Daman & Diu, and Dadra & Nagar Haveli Police Service)</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      position: relative;
+      margin-left: 30px;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">Career Roadmap: DANIPS (Delhi, Andaman & Nicobar Islands, Lakshadweep, Daman & Diu, and Dadra & Nagar Haveli Police Service)</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <div class="step" onclick="toggleStep('danips-hsc-step')">
+      <h3>10th SSC</h3>
+      <p>Choose Any Stream (Arts/Commerce/Science)</p>
+    </div>
+
+    <div id="danips-hsc-step" class="connector hidden" onclick="toggleStep('danips-degree-step')">
+      <div class="step">
+        <h3>11th & 12th (HSC)</h3>
+        <p>Focus on subjects for competitive exams</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('danips-hsc-subjects')">Show Subjects</button>
+        <div id="danips-hsc-subjects" class="subject-tabs">
+          <p>Political Science, History, Geography, Economics</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="danips-degree-step" class="connector hidden" onclick="toggleStep('danips-graduation-step')">
+      <div class="step">
+        <h3>Graduation (Any Stream)</h3>
+        <p>Complete a Bachelor's Degree (BA, BCom, BBA, etc.)</p>
+      </div>
+    </div>
+
+    <div id="danips-graduation-step" class="connector hidden" onclick="toggleStep('danips-upsc-apply-step')">
+      <div class="step">
+        <h3>Apply for UPSC Civil Services</h3>
+        <p>Fill UPSC form & select DANIPS as a preference</p>
+      </div>
+    </div>
+
+    <div id="danips-upsc-apply-step" class="connector hidden" onclick="toggleStep('danips-prelims-step')">
+      <div class="step">
+        <h3>UPSC Prelims</h3>
+        <p>Qualify General Studies and CSAT (Objective Type)</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('danips-prelims-subjects')">Prelims Syllabus</button>
+        <div id="danips-prelims-subjects" class="subject-tabs">
+          <p>History, Polity, Geography, Economics, Environment, Reasoning, Comprehension</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="danips-prelims-step" class="connector hidden" onclick="toggleStep('danips-mains-step')">
+      <div class="step">
+        <h3>UPSC Mains</h3>
+        <p>9 Papers (Essay, GS I-IV, Optional, Language)</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('danips-mains-subjects')">Mains Syllabus</button>
+        <div id="danips-mains-subjects" class="subject-tabs">
+          <p>GS I-IV: History, Polity, Geography, Economy, Science, Ethics, Optional Subject</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="danips-mains-step" class="connector hidden" onclick="toggleStep('danips-interview-step')">
+      <div class="step">
+        <h3>UPSC Interview</h3>
+        <p>Personality Test (based on knowledge, general awareness, ethics)</p>
+      </div>
+    </div>
+
+    <div id="danips-interview-step" class="connector hidden" onclick="toggleStep('danips-allotment-step')">
+      <div class="step">
+        <h3>Get DANIPS Allotment</h3>
+        <p>Service allotted based on merit + preferences</p>
+      </div>
+    </div>
+
+    <div id="danips-allotment-step" class="connector hidden" onclick="toggleStep('danips-training-step')">
+      <div class="step">
+        <h3>Training</h3>
+        <p>Complete training for administrative and police functions in Delhi, Andaman & Nicobar Islands, Lakshadweep, Daman & Diu, and Dadra & Nagar Haveli</p>
+      </div>
+    </div>
+
+    <div id="danips-training-step" class="connector hidden">
+      <div class="step">
+        <h3>Posting</h3>
+        <p>After training, you will be posted in various law enforcement and administrative roles within these Union Territories</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleStep(stepId) {
+      const step = document.getElementById(stepId);
+      if (step) {
+        step.classList.toggle('hidden');
+      }
+    }
+
+    function toggleSubjects(subjectId) {
+      const subjectTab = document.getElementById(subjectId);
+      if (subjectTab) {
+        subjectTab.style.display = subjectTab.style.display === "block" ? "none" : "block";
+      }
+    }
+  </script>
+</body>
+</html>

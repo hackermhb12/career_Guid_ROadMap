@@ -1,0 +1,99 @@
+/* map.css */
+body {
+    background-color: #05111b;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  .roadmap {
+    position: relative;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  .vertical-line {
+    position: absolute;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background-color: #00ff2a;
+  }
+  
+  .connector {
+    position: relative;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+  
+  .connector::before {
+    content: '';
+    width: 60px;
+    height: 4px;
+    background-color: #00ff2a;
+    position: absolute;
+    left: -60px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  
+  .step {
+    background-color: #0b1f2d;
+    padding: 15px 25px;
+    border-left: 5px solid #00ff2a;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #00ff2a33;
+    min-width: 250px;
+    position: relative;
+    margin-left: 30px;
+  }
+  
+  .step h3 {
+    margin: 0 0 5px;
+    color: #00ff2a;
+  }
+  
+  .step p {
+    margin: 0;
+    color: #ccc;
+  }
+  
+  .subject-tabs {
+    display: none;
+    background-color: #0b1f2d;
+    padding: 10px;
+    margin-left: 20px;
+    border-radius: 8px;
+  }
+  
+  .subject-tabs p {
+    color: #ccc;
+    margin: 5px 0;
+  }
+  
+  .show-subjects-btn {
+    background-color: #00ff2a;
+    color: #0b1f2d;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+  
+  .show-subjects-btn:hover {
+    background-color: #00cc22;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  

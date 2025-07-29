@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Career Guide</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="homepage.html" class="nav-link">🏡 Home</a>
+
+      <div class="search-container">
+        <div class="search-icon">🔍</div>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()">📖Course Resources</a>
+      <div class="about-dropdown">
+        <div class="about-icon" onclick="toggleAboutMenu(event)">ℹ️ About Us</div>
+        <div class="about-menu" id="aboutMenu">
+          <div class="about-header">
+            <div class="about-icon-container">ℹ️</div>
+            <div class="about-info">
+              <h4>My Career Guide</h4>
+              <p>Version 2.1.0</p>
+            </div>
+          </div>
+          <a href="#"><span>🏢</span> Our Company</a>
+          <a href="#"><span>👥</span> Our Team</a>
+          <a href="#"><span>📜</span> Mission & Vision</a>
+          <div class="divider"></div>
+          <a href="#"><span>📞</span> Contact Us</a>
+          <a href="#"><span>💼</span> Careers</a>
+          <div class="divider"></div>
+          <a href="#"><span>🔍</span> Privacy Policy</a>
+          <a href="#"><span>📝</span> Terms of Service</a>
+        </div>
+      </div>
+      <div class="profile-dropdown">
+        <div class="profile-icon" onclick="toggleProfileMenu(event)">👤 Profile</div>
+        <div class="profile-menu" id="profileMenu">
+          <div class="profile-header">
+            <div class="profile-pic">JS</div>
+            <div class="profile-info">
+              <h2>Welcome, <%= user.name %></h2>
+              <p>Email: <%= user.email %></p>
+            </div>
+          </div>
+          <a href="#"><span>👤</span> View Profile</a>
+          <a href="#"><span>✏️</span> Edit Profile</a>
+          <a href="#"><span>⚙️</span> Account Settings</a>
+          <div class="divider"></div>
+          <a href="#"><span>🔒</span> Privacy Settings</a>
+          <a href="#"><span>🛡️</span> Security</a>
+          <div class="divider"></div>
+          <a href="#" class="logout-btn"><span>🚪</span> Logout</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <br><br>
+  <div class="container1" id="container1" padding="20px">
+    <h1>Welcome to My Career Guide</h1>
+    <p>Your one-stop solution for career planning and resources.</p>
+    <p>Explore various career paths, educational resources, and job opportunities.</p>
+  </div>
+
+  <!-- Features Section -->
+  <div class="features-section">
+    <h2>Website Features</h2>
+    <div class="features-grid">
+      <div class="feature-item">
+        <h3>🎓 Career Guidance</h3>
+        <p>Get personalized career advice and explore various career paths tailored to your interests.</p>
+      </div>
+      <div class="feature-item">
+        <h3>📚 Educational Resources</h3>
+        <p>Access a wide range of educational materials, courses, and certifications to enhance your skills.</p>
+      </div>
+      <div class="feature-item">
+        <h3>💼 Job Opportunities</h3>
+        <p>Find the latest job openings and internships in your desired field.</p>
+      </div>
+      <div class="feature-item">
+        <h3>🏫 Top Universities & Colleges</h3>
+        <p>Discover the best universities and colleges for your chosen career path.</p>
+      </div>
+      <div class="feature-item">
+        <h3>📈 Business Insights</h3>
+        <p>Learn about top businesses and entrepreneurial opportunities to kickstart your journey.</p>
+      </div>
+      <div class="feature-item">
+        <h3>📝 Competitive Exam Prep</h3>
+        <p>Prepare for competitive exams with curated resources and expert guidance.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sidebar for Course Resources -->
+  <div class="sidebar" id="courseSidebar">
+    <span class="close-btn" onclick="closeSidebar('courseSidebar')">X</span>
+    <h3>Career Resources</h3>
+    
+    <div class="course-category">
+        <h4>Computer Engineering</h4>
+        <a href="https://www.apnacollege.in/" target="_blank">Apana College</a>
+        <a href="https://www.udemy.com" target="_blank">Udemy</a>
+        <a href="https://www.talentbattle.in/" target="_blank">Talent Battle</a>
+        <a href="https://pwskills.com/" target="_blank">PWD</a>
+        <a href="https://www.scaler.com" target="_blank">Scaler Academy</a>
+        <a href="https://www.masaischool.com/" target="_blank">Masai School</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Electronics and Telecommunication Engineering</h4>
+        <a href="https://www.coursera.org" target="_blank">Coursera</a>
+        <a href="https://www.udemy.com" target="_blank">Udemy</a>
+        <a href="https://www.edx.org" target="_blank">edX</a>
+        <a href="https://ocw.mit.edu" target="_blank">MIT OpenCourseWare</a>
+        <a href="https://www.linkedin.com/learning" target="_blank">LinkedIn Learning</a>
+        <a href="https://www.skillshare.com" target="_blank">Skillshare</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Nursing</h4>
+        <a href="https://www.nurse.com" target="_blank">Nurse.com</a>
+        <a href="https://www.nursingce.com" target="_blank">NursingCE</a>
+        <a href="https://www.mededportal.org" target="_blank">MedEdPORTAL</a>
+        <a href="https://learning.nursingtimes.net" target="_blank">Nursing Times Learning</a>
+        <a href="https://www.pluralsight.com" target="_blank">Pluralsight</a>
+        <a href="https://www.futurelearn.com" target="_blank">FutureLearn</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Artificial Intelligence</h4>
+        <a href="https://www.udacity.com" target="_blank">Udacity</a>
+        <a href="https://www.fast.ai" target="_blank">Fast.ai</a>
+        <a href="https://www.datacamp.com" target="_blank">DataCamp</a>
+        <a href="https://www.kaggle.com" target="_blank">Kaggle</a>
+        <a href="https://www.stanford.edu" target="_blank">Stanford University</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Railway Jobs</h4>
+        <a href="https://www.unacademy.com" target="_blank">Unacademy</a>
+        <a href="https://www.testbook.com" target="_blank">Testbook</a>
+        <a href="https://www.gradeup.co" target="_blank">Gradeup</a>
+        <a href="https://byjusexamprep.com" target="_blank">BYJU'S Exam Prep</a>
+        <a href="https://www.careerpower.in" target="_blank">Career Power</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Indian Army</h4>
+        <a href="https://www.ssbcrackexams.com" target="_blank">SSBcrackExams</a>
+        <a href="https://www.defenceadda.com" target="_blank">DefenceAdda</a>
+        <a href="https://www.oliveboard.in" target="_blank">Oliveboard</a>
+        <a href="https://www.gradeup.co" target="_blank">Gradeup</a>
+        <a href="https://www.aie.ac.in" target="_blank">Army Institute of Education</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Banking Jobs</h4>
+        <a href="https://www.ssbcrackexams.com" target="_blank">SSBcrackExams Banking Courses</a>
+        <a href="https://www.rdsonline.in" target="_blank">RDS Online Banking Courses</a>
+        <a href="https://www.pathfinderacademy.in" target="_blank">Pathfinder Academy Banking Courses</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>MBBS</h4>
+        <a href="https://www.aakashdigital.com" target="_blank">Aakash Digital NEET Coaching</a>
+        <a href="https://www.vedantu.com" target="_blank">Vedantu Medical Courses</a>
+        <a href="https://www.medileap.in" target="_blank">MediLeap</a>
+        <a href="https://www.narayanacoaching.com" target="_blank">Narayana Coaching Center</a>
+        <a href="https://www.byjus.com" target="_blank">BYJU's Medical Courses</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Law</h4>
+        <a href="https://www.unacademy.com" target="_blank">Unacademy Law Courses</a>
+        <a href="https://www.legaledge.in" target="_blank">LegalEdge Law Courses</a>
+        <a href="https://www.edugorilla.com" target="_blank">EduGorilla Law Courses</a>
+        <a href="https://www.studyiq.com" target="_blank">Study IQ Law Courses</a>
+        <a href="https://www.careerlauncher.com" target="_blank">Career Launcher Law Courses</a>
+        <a href="https://www.talentsprint.com" target="_blank">TalentSprint Law Courses</a>
+        <a href="https://www.testbook.com" target="_blank">Testbook Law Courses</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>B.Com (Bachelor of Commerce)</h4>
+        <a href="https://www.upgrad.com" target="_blank">UpGrad B.Com Course</a>
+        <a href="https://www.coursera.org" target="_blank">Coursera B.Com Courses</a>
+        <a href="https://www.simplilearn.com" target="_blank">Simplilearn Accounting Courses</a>
+        <a href="https://swayam.gov.in" target="_blank">SWAYAM Courses</a>
+        <a href="https://www.linkedin.com/learning/" target="_blank">LinkedIn Learning Finance Courses</a>
+    </div>
+</div>
+
+  <!-- Sidebar for Main Menu -->
+  <div class="sidebar" id="mainSidebar">
+    <span class="close-btn" onclick="closeSidebar('mainSidebar')">X</span>
+    <a href="Eaducation/my10tree.html">Education</a>
+    <a href="#">Graduation</a>
+    <a href="#">Post Graduation</a>
+    <a href="jobs/JobList.html">Jobs</a>
+    <a href="./Business/business.html">Business</a>
+    <a href="Univercity_list/Univercity.html">Top Universities</a>
+    <a href="Top_colllages/TopCollages.html">Top Colleges</a>
+    <a href="Exam _list.html">Competitive Exams</a>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h4>About My Career Guide</h4>
+        <p>Your trusted platform for career planning, educational resources, and job opportunities.</p>
+      </div>
+      <div class="footer-center">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="homepage.html">Home</a></li>
+          <li><a href="./Business/business.html">Business</a></li>
+          <li><a href="jobs/JobList.html">Jobs</a></li>
+          <li><a href="Univercity_list/Univercity.html">Top Universities</a></li>
+          <li><a href="Exam _list.html">Competitive Exams</a></li>
+        </ul>
+      </div>
+      <div class="footer-right">
+        <h4>Contact Us</h4>
+        <p>Email: support@mycareerguide.com</p>
+        <p>Phone: +91-123-456-7890</p>
+        <p>Follow us:</p>
+        <div class="social-icons">
+          <a href="#"><span>🌐</span></a>
+          <a href="#"><span>📘</span></a>
+          <a href="#"><span>🐦</span></a>
+          <a href="#"><span>📸</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 My Career Guide. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="home.js"></script>
+</body>
+</html>

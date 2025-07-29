@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="#" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹ️About Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exams Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #05111b;
+            color: white;
+        }
+        .header {
+            background-color: #0b1f2d;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 32px;
+            font-weight: bold;
+            color: #00ff2a;
+            border-bottom: 2px solid #00ff2a;
+        }
+        .exam-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            margin: 0 10px;
+        }
+        .exam-item {
+            background-color: #0b1f2d;
+            padding: 20px;
+            text-align: center;
+            border: 2px solid #00ff2a;
+            border-radius: 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .exam-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 10px 2px #00ff2a;
+        }
+        .exam-link {
+            text-decoration: none;
+            color: #00ff2a;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .exam-link:hover {
+            color: white;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        Exam Preparation Resources
+    </div>
+
+    <div class="exam-list">
+        <div class="exam-item">
+            <a href=".\exams\commen\JEE_Main.html" class="exam-link">JEE</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\commen\mpscusc.html" class="exam-link">MPSC</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\CAT.html" class="exam-link">CAT</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\CET.htm" class="exam-link">CET</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\CLAT.html" class="exam-link">CLAT</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\GATE.html" class="exam-link">GATE</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\GMAT.html" class="exam-link">GMAT</a>
+        </div>
+        <div class="exam-item">
+            <a href="".\exams\Compative_exam\GRE.html class="exam-link">GRE</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\IBPS_PO.htm" class="exam-link">IBPS</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\JEE_Advanced.html" class="exam-link">JEE ADVANCE</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\LSAT.html" class="exam-link">LSAT</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\NDA.htm" class="exam-link">NDA</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\Neet.html" class="exam-link">NEET</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\RRB_NTPC.htm" class="exam-link">RRB NTPC</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\SSC_CGL.html" class="exam-link">SSC CGL</a>
+        </div>
+        <div class="exam-item">
+            <a href=".\exams\Compative_exam\UPSC_Civil_Services.html" class="exam-link">UPSC</a>
+        </div>
+    </div>
+
+    <script>
+        // You can add additional JavaScript functionality here
+        document.querySelectorAll('.exam-link').forEach(link => {
+            link.addEventListener('click', function (e) {
+                 // Prevent default action for demonstration
+               
+            });
+        });
+    </script>
+</body>
+</html>

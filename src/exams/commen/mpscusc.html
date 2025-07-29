@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="#" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹ️About Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UPSC Career Roadmap</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      display: none;
+    }
+
+    .connector.active {
+      display: flex;
+    }
+
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      position: relative;
+      margin-left: 30px;
+      cursor: pointer;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+
+    .step:first-child::before {
+      display: none;
+    }
+
+    /* Additional styling to fix the overlap */
+    .connector p {
+      margin-top: 10px;
+    }
+
+    .connector h3 {
+      margin-top: 10px;
+    }
+
+    .tabs {
+      display: none;
+      margin-top: 10px;
+      background-color: #1e2a36;
+      padding: 15px;
+      border-radius: 8px;
+      width: 100%;
+    }
+
+    .tabs.active {
+      display: block;
+    }
+
+    .tabs ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 15px;
+    }
+
+    .tabs ul li {
+      background-color: #00ff2a;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .tab-content {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #1e2a36;
+      border-radius: 5px;
+    }
+
+    .tab-content h4 {
+      margin-bottom: 10px;
+      color: #00ff2a;
+    }
+
+    .tab-content p {
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">UPSC Career Roadmap</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <div class="step" onclick="toggleStep('step1')">
+      <h3>10th SSC</h3>
+      <p>Choose Science / Commerce / Arts Stream</p>
+    </div>
+
+    <div class="connector" id="step1">
+      <div class="step" onclick="toggleStep('step2')">
+        <h3>11th & 12th (Any Stream)</h3>
+        <p>Focus on Fundamentals and UPSC-specific subjects</p>
+      </div>
+    </div>
+
+    <div class="connector" id="step2">
+      <div class="step" onclick="toggleStep('step3')">
+        <h3>Graduation (Any Field)</h3>
+        <p>Complete Bachelor's degree (BA, BCom, BSc, etc.)</p>
+      </div>
+    </div>
+
+    <div class="connector" id="step3">
+      <div class="step" onclick="toggleStep('step4')">
+        <h3>UPSC Preparation</h3>
+        <p>Join Coaching or Self-study for Prelims & Mains</p>
+      </div>
+    </div>
+
+    <div class="connector" id="step4">
+      <div class="step" onclick="toggleStep('step5')">
+        <h3>UPSC Prelims Exam</h3>
+        <p>Attempt the UPSC Prelims Exam</p>
+        <div class="tabs" id="prelims-tabs">
+          <ul>
+            <li onclick="showTabContent('gs1')">General Studies Paper 1</li>
+            <li onclick="showTabContent('gs2')">General Studies Paper 2</li>
+            <li onclick="showTabContent('csat')">CSAT</li>
+          </ul>
+          <div id="gs1" class="tab-content">
+            <h4>General Studies Paper 1</h4>
+            <p>Topics: History, Geography, Polity, Economy, Science and Technology, etc.</p>
+          </div>
+          <div id="gs2" class="tab-content">
+            <h4>General Studies Paper 2</h4>
+            <p>Topics: Governance, Polity, Social Justice, International Relations, etc.</p>
+          </div>
+          <div id="csat" class="tab-content">
+            <h4>CSAT</h4>
+            <p>Topics: Mental Ability, Logical Reasoning, General Awareness, etc.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="connector" id="step5">
+      <div class="step" onclick="toggleStep('step6')">
+        <h3>UPSC Mains Exam</h3>
+        <p>Attempt the UPSC Mains Exam</p>
+        <div class="tabs" id="mains-tabs">
+          <ul>
+            <li onclick="showTabContent('mains1')">Paper 1: Essay</li>
+            <li onclick="showTabContent('mains2')">Paper 2: General Studies Paper 1</li>
+            <li onclick="showTabContent('mains3')">Paper 3: General Studies Paper 2</li>
+            <li onclick="showTabContent('mains4')">Paper 4: General Studies Paper 3</li>
+            <li onclick="showTabContent('mains5')">Paper 5: General Studies Paper 4</li>
+            <li onclick="showTabContent('mains6')">Paper 6: Optional Subject Paper 1</li>
+            <li onclick="showTabContent('mains7')">Paper 7: Optional Subject Paper 2</li>
+          </ul>
+          <div id="mains1" class="tab-content">
+            <h4>Essay Paper</h4>
+            <p>Topics: Essay writing on various issues and challenges.</p>
+          </div>
+          <div id="mains2" class="tab-content">
+            <h4>General Studies Paper 1</h4>
+            <p>Topics: Indian Heritage, Culture, History, Geography, etc.</p>
+          </div>
+          <div id="mains3" class="tab-content">
+            <h4>General Studies Paper 2</h4>
+            <p>Topics: Governance, Constitution, Polity, Social Justice, etc.</p>
+          </div>
+          <div id="mains4" class="tab-content">
+            <h4>General Studies Paper 3</h4>
+            <p>Topics: Technology, Economic Development, Environment, etc.</p>
+          </div>
+          <div id="mains5" class="tab-content">
+            <h4>General Studies Paper 4</h4>
+            <p>Topics: Ethics, Integrity, and Aptitude</p>
+          </div>
+          <div id="mains6" class="tab-content">
+            <h4>Optional Subject Paper 1</h4>
+            <p>Topics: Based on the chosen optional subject (e.g., Geography, Political Science, etc.)</p>
+          </div>
+          <div id="mains7" class="tab-content">
+            <h4>Optional Subject Paper 2</h4>
+            <p>Topics: Based on the chosen optional subject (e.g., Geography, Political Science, etc.)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="connector" id="step6">
+      <div class="step" onclick="toggleStep('step7')">
+        <h3>UPSC Interview</h3>
+        <p>Appear for the UPSC Interview/Personality Test</p>
+      </div>
+    </div>
+
+    <div class="connector" id="step7">
+      <div class="step">
+        <h3>Join Services</h3>
+        <p>Crack the UPSC Exam and Join Services like IAS, IPS, IFS, etc.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleStep(stepId) {
+      const stepElement = document.getElementById(stepId);
+      stepElement.classList.toggle('active');
+    }
+
+    function showTabContent(tabId) {
+      const allTabs = document.querySelectorAll('.tab-content');
+      allTabs.forEach(tab => tab.style.display = 'none');
+
+      const selectedTab = document.getElementById(tabId);
+      selectedTab.style.display = 'block';
+    }
+
+    // Show the tabs when the UPSC Prelims step is clicked
+    document.getElementById('step4').onclick = function() {
+      const tabs = document.getElementById('prelims-tabs');
+      tabs.classList.toggle('active');
+    };
+
+    // Show the tabs when the UPSC Mains step is clicked
+    document.getElementById('step5').onclick = function() {
+      const tabs = document.getElementById('mains-tabs');
+      tabs.classList.toggle('active');
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="#" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹAbout Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Graphical Career Roadmap: Indian Revenue Service (IRS)</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      position: relative;
+      margin-left: 30px;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">Career Roadmap: Indian Revenue Service (IRS)</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <div class="step" onclick="toggleStep('irs-hsc-step')">
+      <h3>10th SSC</h3>
+      <p>Choose Any Stream (Science, Commerce or Arts)</p>
+    </div>
+
+    <div id="irs-hsc-step" class="connector hidden" onclick="toggleStep('irs-degree-step')">
+      <div class="step">
+        <h3>11th & 12th (HSC)</h3>
+        <p>Build foundation for UPSC with basic subjects</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('irs-hsc-subjects')">Show Subjects</button>
+        <div id="irs-hsc-subjects" class="subject-tabs">
+          <p>Economics, Accountancy, History, Polity, Maths</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="irs-degree-step" class="connector hidden" onclick="toggleStep('irs-eligibility-step')">
+      <div class="step">
+        <h3>Graduation (Any Stream)</h3>
+        <p>Complete a recognized Bachelor's Degree</p>
+      </div>
+    </div>
+
+    <div id="irs-eligibility-step" class="connector hidden" onclick="toggleStep('irs-prep-step')">
+      <div class="step">
+        <h3>Eligible for UPSC CSE</h3>
+        <p>Start UPSC Civil Services preparation</p>
+      </div>
+    </div>
+
+    <div id="irs-prep-step" class="connector hidden" onclick="toggleStep('irs-prelims-step')">
+      <div class="step">
+        <h3>UPSC Preparation</h3>
+        <p>Study GS, CSAT, Optional Subjects, and Current Affairs</p>
+      </div>
+    </div>
+
+    <div id="irs-prelims-step" class="connector hidden" onclick="toggleStep('irs-mains-step')">
+      <div class="step">
+        <h3>UPSC Prelims</h3>
+        <p>Objective Test: GS + CSAT</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('irs-prelims-syllabus')">Show Syllabus</button>
+        <div id="irs-prelims-syllabus" class="subject-tabs">
+          <p>Polity, History, Geography, Environment, Current Affairs, Quant, Reasoning</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="irs-mains-step" class="connector hidden" onclick="toggleStep('irs-interview-step')">
+      <div class="step">
+        <h3>UPSC Mains</h3>
+        <p>Descriptive Exam: 9 Papers including Optional</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('irs-mains-syllabus')">Show Paper List</button>
+        <div id="irs-mains-syllabus" class="subject-tabs">
+          <p>Essay, GS I-IV, English, Language Paper, Optional I & II</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="irs-interview-step" class="connector hidden" onclick="toggleStep('irs-selection-step')">
+      <div class="step">
+        <h3>UPSC Interview</h3>
+        <p>Personality Test (275 marks)</p>
+      </div>
+    </div>
+
+    <div id="irs-selection-step" class="connector hidden" onclick="toggleStep('irs-allotment-step')">
+      <div class="step">
+        <h3>Get Allotted to IRS</h3>
+        <p>Based on UPSC Rank and Service Preference</p>
+      </div>
+    </div>
+
+    <div id="irs-allotment-step" class="connector hidden" onclick="toggleStep('irs-training-step')">
+      <div class="step">
+        <h3>Training at NADT, Nagpur</h3>
+        <p>Specialized training for IRS officers</p>
+      </div>
+    </div>
+
+    <div id="irs-training-step" class="connector hidden">
+      <div class="step">
+        <h3>Posting as Assistant Commissioner</h3>
+        <p>Begin service under the Income Tax/Central GST department</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleStep(stepId) {
+      const step = document.getElementById(stepId);
+      if (step) {
+        step.classList.toggle('hidden');
+      }
+    }
+
+    function toggleSubjects(subjectId) {
+      const subjectTab = document.getElementById(subjectId);
+      if (subjectTab) {
+        subjectTab.style.display = subjectTab.style.display === "block" ? "none" : "block";
+      }
+    }
+  </script>
+</body>
+</html>

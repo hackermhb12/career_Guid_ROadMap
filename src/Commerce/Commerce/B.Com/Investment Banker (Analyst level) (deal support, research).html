@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Graphical Career Roadmap: Investment Banker</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      margin-left: 30px;
+    }
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">Career Roadmap: Investment Banker</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <!-- Step 1: 10th SSC -->
+    <div class="connector step" onclick="toggleStep('stream-step')">
+      <h3>10th SSC</h3>
+      <p>Solid foundation in Maths & Communication</p>
+    </div>
+
+    <!-- Step 2: 11th & 12th -->
+    <div id="stream-step" class="connector hidden" onclick="toggleStep('degree-step')">
+      <div class="step">
+        <h3>11th & 12th</h3>
+        <p>Choose Commerce (with Maths) or Science</p>
+        <button class="show-subjects-btn" onclick="event.stopPropagation(); toggleSubjects('stream-subjects')">Show Subjects</button>
+        <div id="stream-subjects" class="subject-tabs">
+          <p>Mathematics, Economics, Accountancy, Business Studies, English</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3: Bachelor’s Degree -->
+    <div id="degree-step" class="connector hidden" onclick="toggleStep('skills-step')">
+      <div class="step">
+        <h3>Bachelor’s Degree</h3>
+        <p>B.Com (Finance), BBA Finance, BSc Economics, BAF or any grad</p>
+      </div>
+    </div>
+
+    <!-- Step 4: Certifications & Skills -->
+    <div id="skills-step" class="connector hidden" onclick="toggleStep('internship-step')">
+      <div class="step">
+        <h3>Certifications & Skills</h3>
+        <p>Financial Modeling, Valuation, Excel, PowerPoint</p>
+        <button class="show-subjects-btn" onclick="event.stopPropagation(); toggleSubjects('skills-subjects')">Show List</button>
+        <div id="skills-subjects" class="subject-tabs">
+          <p>CFA Level I, CAT Certification, M&A Modeling, DCF, LBO Models, Pitchbook Tools</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 5: Internship / Projects -->
+    <div id="internship-step" class="connector hidden" onclick="toggleStep('entry-job-step')">
+      <div class="step">
+        <h3>Internship / Projects</h3>
+        <p>Deal support / research internships at banks or boutiques</p>
+      </div>
+    </div>
+
+    <!-- Step 6: Entry-Level Analyst -->
+    <div id="entry-job-step" class="connector hidden" onclick="toggleStep('mba-step')">
+      <div class="step">
+        <h3>Entry-Level Analyst</h3>
+        <p>Investment Banking Analyst – financial modeling & research</p>
+      </div>
+    </div>
+
+    <!-- Step 7: Advanced Qualification -->
+    <div id="mba-step" class="connector hidden" onclick="toggleStep('associate-step')">
+      <div class="step">
+        <h3>Advanced Qualification</h3>
+        <p>Pursue CFA Level II/III or MBA (Finance)</p>
+      </div>
+    </div>
+
+    <!-- Step 8: Mid-Level Associate -->
+    <div id="associate-step" class="connector hidden" onclick="toggleStep('managerial-step')">
+      <div class="step">
+        <h3>Mid-Level Associate</h3>
+        <p>Associate role – lead small deal teams & client pitches</p>
+      </div>
+    </div>
+
+    <!-- Step 9: Managerial Role -->
+    <div id="managerial-step" class="connector hidden" onclick="toggleStep('leadership-step')">
+      <div class="step">
+        <h3>Managerial Role</h3>
+        <p>Vice President – manage transactions & client relationships</p>
+      </div>
+    </div>
+
+    <!-- Step 10: Leadership & Specialization -->
+    <div id="leadership-step" class="connector hidden">
+      <div class="step">
+        <h3>Leadership & Specialization</h3>
+        <p>Director/MD track, Head of Investment Banking or Advisory</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleStep(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('hidden');
+    }
+    function toggleSubjects(id) {
+      const tab = document.getElementById(id);
+      tab.style.display = (tab.style.display === 'block' ? 'none' : 'block');
+    }
+  </script>
+</body>
+</html>

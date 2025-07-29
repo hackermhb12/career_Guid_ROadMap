@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Graphical Career Roadmap: Finance Executive/Officer</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      margin-left: 30px;
+    }
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">Career Roadmap: Finance Executive/Officer</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <!-- Step 1: 10th SSC -->
+    <div class="connector step" onclick="toggleStep('hsc-step')">
+      <h3>10th SSC</h3>
+      <p>Build strong fundamentals in Maths & English</p>
+    </div>
+
+    <!-- Step 2: 11th & 12th -->
+    <div id="hsc-step" class="connector hidden" onclick="toggleStep('degree-step')">
+      <div class="step">
+        <h3>11th & 12th</h3>
+        <p>Choose Commerce (ideal) or Science</p>
+        <button class="show-subjects-btn" onclick="event.stopPropagation(); toggleSubjects('hsc-subjects')">Show Subjects</button>
+        <div id="hsc-subjects" class="subject-tabs">
+          <p>Accountancy, Economics, Business Studies, Mathematics, Statistics, English</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3: Bachelor’s Degree -->
+    <div id="degree-step" class="connector hidden" onclick="toggleStep('skills-step')">
+      <div class="step">
+        <h3>Bachelor’s Degree</h3>
+        <p>B.Com (Finance), BBA Finance, BSc Finance, BAF or any graduate</p>
+      </div>
+    </div>
+
+    <!-- Step 4: Key Skills & Tools -->
+    <div id="skills-step" class="connector hidden" onclick="toggleStep('internship-step')">
+      <div class="step">
+        <h3>Skills & Tools</h3>
+        <p>Cash Flow Analysis, Working Capital Mgmt, MIS Reporting</p>
+        <button class="show-subjects-btn" onclick="event.stopPropagation(); toggleSubjects('skills-subjects')">Show Tools</button>
+        <div id="skills-subjects" class="subject-tabs">
+          <p>Advanced Excel, SAP FI, Tally, ERP Reporting, Power BI/Tableau</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 5: Internship / Projects -->
+    <div id="internship-step" class="connector hidden" onclick="toggleStep('entry-job-step')">
+      <div class="step">
+        <h3>Internship / Projects</h3>
+        <p>Exposure in finance teams of corporates or consultancies</p>
+      </div>
+    </div>
+
+    <!-- Step 6: Entry-Level Role -->
+    <div id="entry-job-step" class="connector hidden" onclick="toggleStep('certification-step')">
+      <div class="step">
+        <h3>Entry-Level Executive</h3>
+        <p>Finance Executive / Financial Officer – cash flow & WC tasks</p>
+      </div>
+    </div>
+
+    <!-- Step 7: Professional Certifications -->
+    <div id="certification-step" class="connector hidden" onclick="toggleStep('mid-level-step')">
+      <div class="step">
+        <h3>Certifications</h3>
+        <p>CFA Level I, CMA, MBA Finance, Certification in Cash Flow Mgmt</p>
+      </div>
+    </div>
+
+    <!-- Step 8: Mid-Level Role -->
+    <div id="mid-level-step" class="connector hidden" onclick="toggleStep('managerial-step')">
+      <div class="step">
+        <h3>Mid-Level Role</h3>
+        <p>Senior Finance Executive / Working Capital Analyst</p>
+      </div>
+    </div>
+
+    <!-- Step 9: Managerial Role -->
+    <div id="managerial-step" class="connector hidden" onclick="toggleStep('leadership-step')">
+      <div class="step">
+        <h3>Managerial Role</h3>
+        <p>Finance Manager / Treasury Manager</p>
+      </div>
+    </div>
+
+    <!-- Step 10: Leadership & Specialization -->
+    <div id="leadership-step" class="connector hidden">
+      <div class="step">
+        <h3>Leadership & Specialization</h3>
+        <p>Head of Finance, Director of Working Capital, CFO track</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleStep(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('hidden');
+    }
+    function toggleSubjects(id) {
+      const tab = document.getElementById(id);
+      tab.style.display = (tab.style.display === 'block' ? 'none' : 'block');
+    }
+  </script>
+</body>
+</html>

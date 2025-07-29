@@ -1,0 +1,982 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Career Guide</title>
+  <link rel="stylesheet" href="/src/home.css">
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="homepage.html" class="nav-link">🏡 Home</a>
+
+      <div class="search-container">
+        <div class="search-icon">🔍</div>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()">📖Course Resources</a>
+      <div class="about-dropdown">
+        <div class="about-icon" onclick="toggleAboutMenu(event)">ℹ️ About Us</div>
+        <div class="about-menu" id="aboutMenu">
+          <div class="about-header">
+            <div class="about-icon-container">ℹ️</div>
+            <div class="about-info">
+              <h4>My Career Guide</h4>
+              <p>Version 2.1.0</p>
+            </div>
+          </div>
+          <a href="#"><span>🏢</span> Our Company</a>
+          <a href="#"><span>👥</span> Our Team</a>
+          <a href="#"><span>📜</span> Mission & Vision</a>
+          <div class="divider"></div>
+          <a href="#"><span>📞</span> Contact Us</a>
+          <a href="#"><span>💼</span> Careers</a>
+          <div class="divider"></div>
+          <a href="#"><span>🔍</span> Privacy Policy</a>
+          <a href="#"><span>📝</span> Terms of Service</a>
+        </div>
+      </div>
+      <div class="profile-dropdown">
+        <div class="profile-icon" onclick="toggleProfileMenu(event)">👤 Profile</div>
+        <div class="profile-menu" id="profileMenu">
+          <div class="profile-header">
+            <div class="profile-pic">JS</div>
+            <div class="profile-info">
+              <h4>John Smith</h4>
+              <p>john.smith@example.com</p>
+            </div>
+          </div>
+          <a href="#"><span>👤</span> View Profile</a>
+          <a href="#"><span>✏️</span> Edit Profile</a>
+          <a href="#"><span>⚙️</span> Account Settings</a>
+          <div class="divider"></div>
+          <a href="#"><span>🔒</span> Privacy Settings</a>
+          <a href="#"><span>🛡️</span> Security</a>
+          <div class="divider"></div>
+          <a href="#" class="logout-btn"><span>🚪</span> Logout</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sidebar for Course Resources -->
+  <div class="sidebar" id="courseSidebar">
+    <span class="close-btn" onclick="closeSidebar('courseSidebar')">X</span>
+    <h3>Career Resources</h3>
+    
+    <div class="course-category">
+        <h4>Computer Engineering</h4>
+        <a href="https://www.apnacollege.in/" target="_blank">Apana College</a>
+        <a href="https://www.udemy.com" target="_blank">Udemy</a>
+        <a href="https://www.talentbattle.in/" target="_blank">Talent Battle</a>
+        <a href="https://pwskills.com/" target="_blank">PWD</a>
+        <a href="https://www.scaler.com" target="_blank">Scaler Academy</a>
+        <a href="https://www.masaischool.com/" target="_blank">Masai School</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Electronics and Telecommunication Engineering</h4>
+        <a href="https://www.coursera.org" target="_blank">Coursera</a>
+        <a href="https://www.udemy.com" target="_blank">Udemy</a>
+        <a href="https://www.edx.org" target="_blank">edX</a>
+        <a href="https://ocw.mit.edu" target="_blank">MIT OpenCourseWare</a>
+        <a href="https://www.linkedin.com/learning" target="_blank">LinkedIn Learning</a>
+        <a href="https://www.skillshare.com" target="_blank">Skillshare</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Nursing</h4>
+        <a href="https://www.nurse.com" target="_blank">Nurse.com</a>
+        <a href="https://www.nursingce.com" target="_blank">NursingCE</a>
+        <a href="https://www.mededportal.org" target="_blank">MedEdPORTAL</a>
+        <a href="https://learning.nursingtimes.net" target="_blank">Nursing Times Learning</a>
+        <a href="https://www.pluralsight.com" target="_blank">Pluralsight</a>
+        <a href="https://www.futurelearn.com" target="_blank">FutureLearn</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Artificial Intelligence</h4>
+        <a href="https://www.udacity.com" target="_blank">Udacity</a>
+        <a href="https://www.fast.ai" target="_blank">Fast.ai</a>
+        <a href="https://www.datacamp.com" target="_blank">DataCamp</a>
+        <a href="https://www.kaggle.com" target="_blank">Kaggle</a>
+        <a href="https://www.stanford.edu" target="_blank">Stanford University</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Railway Jobs</h4>
+        <a href="https://www.unacademy.com" target="_blank">Unacademy</a>
+        <a href="https://www.testbook.com" target="_blank">Testbook</a>
+        <a href="https://www.gradeup.co" target="_blank">Gradeup</a>
+        <a href="https://byjusexamprep.com" target="_blank">BYJU'S Exam Prep</a>
+        <a href="https://www.careerpower.in" target="_blank">Career Power</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Indian Army</h4>
+        <a href="https://www.ssbcrackexams.com" target="_blank">SSBcrackExams</a>
+        <a href="https://www.defenceadda.com" target="_blank">DefenceAdda</a>
+        <a href="https://www.oliveboard.in" target="_blank">Oliveboard</a>
+        <a href="https://www.gradeup.co" target="_blank">Gradeup</a>
+        <a href="https://www.aie.ac.in" target="_blank">Army Institute of Education</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Banking Jobs</h4>
+        <a href="https://www.ssbcrackexams.com" target="_blank">SSBcrackExams Banking Courses</a>
+        <a href="https://www.rdsonline.in" target="_blank">RDS Online Banking Courses</a>
+        <a href="https://www.pathfinderacademy.in" target="_blank">Pathfinder Academy Banking Courses</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>MBBS</h4>
+        <a href="https://www.aakashdigital.com" target="_blank">Aakash Digital NEET Coaching</a>
+        <a href="https://www.vedantu.com" target="_blank">Vedantu Medical Courses</a>
+        <a href="https://www.medileap.in" target="_blank">MediLeap</a>
+        <a href="https://www.narayanacoaching.com" target="_blank">Narayana Coaching Center</a>
+        <a href="https://www.byjus.com" target="_blank">BYJU's Medical Courses</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>Law</h4>
+        <a href="https://www.unacademy.com" target="_blank">Unacademy Law Courses</a>
+        <a href="https://www.legaledge.in" target="_blank">LegalEdge Law Courses</a>
+        <a href="https://www.edugorilla.com" target="_blank">EduGorilla Law Courses</a>
+        <a href="https://www.studyiq.com" target="_blank">Study IQ Law Courses</a>
+        <a href="https://www.careerlauncher.com" target="_blank">Career Launcher Law Courses</a>
+        <a href="https://www.talentsprint.com" target="_blank">TalentSprint Law Courses</a>
+        <a href="https://www.testbook.com" target="_blank">Testbook Law Courses</a>
+    </div>
+    
+    <div class="course-category">
+        <h4>B.Com (Bachelor of Commerce)</h4>
+        <a href="https://www.upgrad.com" target="_blank">UpGrad B.Com Course</a>
+        <a href="https://www.coursera.org" target="_blank">Coursera B.Com Courses</a>
+        <a href="https://www.simplilearn.com" target="_blank">Simplilearn Accounting Courses</a>
+        <a href="https://swayam.gov.in" target="_blank">SWAYAM Courses</a>
+        <a href="https://www.linkedin.com/learning/" target="_blank">LinkedIn Learning Finance Courses</a>
+    </div>
+</div>
+
+  <!-- Sidebar for Main Menu -->
+  <div class="sidebar" id="mainSidebar">
+    <span class="close-btn" onclick="closeSidebar('mainSidebar')">X</span>
+    <a href="Eaducation\my10tree.html">Education</a>
+    <a href="#">Graduation</a>
+    <a href="#">Post Graduation</a>
+    <a href="jobs\JobList.html">Jobs</a>
+    <a href="#">Business</a>
+    <a href="Univercity_list\Univercity.html">Top Universities</a>
+    <a href="Top_colllages\TopCollages.html">Top Colleges</a>
+    <a href="Exam _list.html">Competitive Exams</a>
+   
+  </div>
+
+  <script src="home.js"></script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Top Businesses: India & Global</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #00ff2a;
+      text-align: center;
+    }
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 300px;
+      position: relative;
+      margin-left: 30px;
+    }
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+    .hidden {
+      display: none;
+    }
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Top Businesses</h1>
+
+  <h2 style="color:#00ff2a;">🇮🇳 Top Indian Businesses</h2>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <div class="step" onclick="toggleStep('india1')">
+      <h3>1. Reliance Industries</h3>
+      <p>Oil, Retail, Telecom</p>
+    </div>
+    <div id="india1" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.ril.com" target="_blank" style="color:#00ff2a;">ril.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/Reliance_Industries" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('india2')">
+      <h3>2. Tata Group</h3>
+      <p>Automobiles, IT, Steel, and more</p>
+    </div>
+    <div id="india2" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.tata.com" target="_blank" style="color:#00ff2a;">tata.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/Tata_Group" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('india3')">
+      <h3>3. Infosys</h3>
+      <p>IT Services & Consulting</p>
+    </div>
+    <div id="india3" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.infosys.com" target="_blank" style="color:#00ff2a;">infosys.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/Infosys" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('india4')">
+      <h3>4. HDFC Bank</h3>
+      <p>Banking & Financial Services</p>
+    </div>
+    <div id="india4" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.hdfcbank.com" target="_blank" style="color:#00ff2a;">hdfcbank.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/HDFC_Bank" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('india5')">
+      <h3>5. Adani Group</h3>
+      <p>Energy, Infrastructure, Logistics</p>
+    </div>
+    <div id="india5" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.adani.com" target="_blank" style="color:#00ff2a;">adani.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/Adani_Group" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('india6')">
+        <h3>6. Wipro</h3>
+        <p>IT Services & Consulting</p>
+      </div>
+      <div id="india6" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.wipro.com" target="_blank" style="color:#00ff2a;">wipro.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Wipro" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india7')">
+        <h3>7. ICICI Bank</h3>
+        <p>Banking & Financial Services</p>
+      </div>
+      <div id="india7" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.icicibank.com" target="_blank" style="color:#00ff2a;">icicibank.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/ICICI_Bank" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india8')">
+        <h3>8. Larsen & Toubro (L&T)</h3>
+        <p>Engineering & Construction</p>
+      </div>
+      <div id="india8" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.larsentoubro.com" target="_blank" style="color:#00ff2a;">larsentoubro.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Larsen_%26_Toubro" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india9')">
+        <h3>9. Mahindra Group</h3>
+        <p>Automobiles, IT, Finance</p>
+      </div>
+      <div id="india9" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.mahindra.com" target="_blank" style="color:#00ff2a;">mahindra.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Mahindra_Group" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india10')">
+        <h3>10. State Bank of India (SBI)</h3>
+        <p>Banking & Financial Services</p>
+      </div>
+      <div id="india10" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.onlinesbi.com" target="_blank" style="color:#00ff2a;">onlinesbi.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/State_Bank_of_India" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      <div class="step" onclick="toggleStep('india11')">
+        <h3>11. HDFC Bank</h3>
+        <p>Banking & Financial Services</p>
+      </div>
+      <div id="india11" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.hdfcbank.com" target="_blank" style="color:#00ff2a;">hdfcbank.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/HDFC_Bank" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india12')">
+        <h3>12. Infosys</h3>
+        <p>Information Technology</p>
+      </div>
+      <div id="india12" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.infosys.com" target="_blank" style="color:#00ff2a;">infosys.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Infosys" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india13')">
+        <h3>13. Hindustan Unilever</h3>
+        <p>Consumer Goods</p>
+      </div>
+      <div id="india13" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.hul.co.in" target="_blank" style="color:#00ff2a;">hul.co.in</a><br>
+            <a href="https://en.wikipedia.org/wiki/Hindustan_Unilever" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india14')">
+        <h3>14. Axis Bank</h3>
+        <p>Banking & Financial Services</p>
+      </div>
+      <div id="india14" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.axisbank.com" target="_blank" style="color:#00ff2a;">axisbank.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Axis_Bank" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india15')">
+        <h3>15. HCL Technologies</h3>
+        <p>Information Technology</p>
+      </div>
+      <div id="india15" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.hcltech.com" target="_blank" style="color:#00ff2a;">hcltech.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/HCL_Technologies" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india16')">
+        <h3>16. Bajaj Finserv</h3>
+        <p>Financial Services</p>
+      </div>
+      <div id="india16" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.bajajfinserv.in" target="_blank" style="color:#00ff2a;">bajajfinserv.in</a><br>
+            <a href="https://en.wikipedia.org/wiki/Bajaj_Finserv" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india17')">
+        <h3>17. ITC Limited</h3>
+        <p>Conglomerate</p>
+      </div>
+      <div id="india17" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.itcportal.com" target="_blank" style="color:#00ff2a;">itcportal.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/ITC_Limited" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india18')">
+        <h3>18. Kotak Mahindra Bank</h3>
+        <p>Banking & Financial Services</p>
+      </div>
+      <div id="india18" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.kotak.com" target="_blank" style="color:#00ff2a;">kotak.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Kotak_Mahindra_Bank" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india19')">
+        <h3>19. JSW Steel</h3>
+        <p>Steel Manufacturing</p>
+      </div>
+      <div id="india19" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.jsw.in/steel" target="_blank" style="color:#00ff2a;">jsw.in/steel</a><br>
+            <a href="https://en.wikipedia.org/wiki/JSW_Steel" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india20')">
+        <h3>20. Maruti Suzuki</h3>
+        <p>Automotive</p>
+      </div>
+      <div id="india20" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.marutisuzuki.com" target="_blank" style="color:#00ff2a;">marutisuzuki.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Maruti_Suzuki" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india21')">
+        <h3>21. Adani Enterprises</h3>
+        <p>Conglomerate</p>
+      </div>
+      <div id="india21" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.adanienterprises.com" target="_blank" style="color:#00ff2a;">adanienterprises.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Adani_Enterprises" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india22')">
+        <h3>22. Bharat Petroleum Corporation Limited (BPCL)</h3>
+        <p>Oil & Gas</p>
+      </div>
+      <div id="india22" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.bharatpetroleum.in" target="_blank" style="color:#00ff2a;">bharatpetroleum.in</a><br>
+            <a href="https://en.wikipedia.org/wiki/Bharat_Petroleum" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india23')">
+        <h3>23. NTPC Limited</h3>
+        <p>Electric Utilities</p>
+      </div>
+      <div id="india23" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.ntpc.co.in" target="_blank" style="color:#00ff2a;">ntpc.co.in</a><br>
+            <a href="https://en.wikipedia.org/wiki/NTPC_Limited" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('india24')">
+        <h3>24. Coal India</h3>
+        <p>Mining</p>
+      </div>
+      <div id="india24" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.coalindia.in" target="_blank" style="color:#00ff2a;">coalindia.in</a><br>
+            <a href="https://en.wikipedia.org/wiki/Coal_India" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      
+            
+      
+       
+      
+      
+  </div>
+
+  <h2 style="color:#00ff2a; margin-top: 50px;">🌍 Top Global Businesses</h2>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <div class="step" onclick="toggleStep('global1')">
+      <h3>1. Apple Inc.</h3>
+      <p>Consumer Electronics</p>
+    </div>
+    <div id="global1" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.apple.com" target="_blank" style="color:#00ff2a;">apple.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/Apple_Inc." target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('global2')">
+      <h3>2. Microsoft</h3>
+      <p>Software, Cloud Services</p>
+    </div>
+    <div id="global2" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.microsoft.com" target="_blank" style="color:#00ff2a;">microsoft.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/Microsoft" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('global3')">
+      <h3>3. Amazon</h3>
+      <p>E-commerce & Cloud</p>
+    </div>
+    <div id="global3" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.amazon.com" target="_blank" style="color:#00ff2a;">amazon.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/Amazon_(company)" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('global4')">
+      <h3>4. Alphabet Inc. (Google)</h3>
+      <p>Internet Services & AI</p>
+    </div>
+    <div id="global4" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.abc.xyz" target="_blank" style="color:#00ff2a;">abc.xyz</a><br>
+          <a href="https://en.wikipedia.org/wiki/Alphabet_Inc." target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="step" onclick="toggleStep('global5')">
+      <h3>5. Tesla Inc.</h3>
+      <p>Electric Vehicles & Energy</p>
+    </div>
+    <div id="global5" class="connector hidden">
+      <div class="step">
+        <h3>Website</h3>
+        <p>
+          <a href="https://www.tesla.com" target="_blank" style="color:#00ff2a;">tesla.com</a><br>
+          <a href="https://en.wikipedia.org/wiki/Tesla,_Inc." target="_blank" style="color:#00ff2a;">Wikipedia</a>
+        </p>
+      </div>
+      <div class="step" onclick="toggleStep('global1')">
+  <h3>1. Walmart</h3>
+  <p>Retail</p>
+</div>
+<div id="global1" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="https://www.walmart.com" target="_blank" style="color:#00ff2a;">walmart.com</a><br>
+      <a href="https://en.wikipedia.org/wiki/Walmart" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global2')">
+  <h3>2. Amazon</h3>
+  <p>E-commerce and Cloud Computing</p>
+</div>
+<div id="global2" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="https://www.amazon.com" target="_blank" style="color:#00ff2a;">amazon.com</a><br>
+      <a href="https://en.wikipedia.org/wiki/Amazon_(company)" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global3')">
+  <h3>3. State Grid Corporation of China</h3>
+  <p>Energy</p>
+</div>
+<div id="global3" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="http://www.sgcc.com.cn" target="_blank" style="color:#00ff2a;">sgcc.com.cn</a><br>
+      <a href="https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global4')">
+  <h3>4. Saudi Aramco</h3>
+  <p>Oil and Gas</p>
+</div>
+<div id="global4" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="https://www.aramco.com" target="_blank" style="color:#00ff2a;">aramco.com</a><br>
+      <a href="https://en.wikipedia.org/wiki/Saudi_Aramco" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global5')">
+  <h3>5. Sinopec Group</h3>
+  <p>Oil and Gas</p>
+</div>
+<div id="global5" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="http://www.sinopecgroup.com" target="_blank" style="color:#00ff2a;">sinopecgroup.com</a><br>
+      <a href="https://en.wikipedia.org/wiki/Sinopec" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global6')">
+  <h3>6. China National Petroleum Corporation</h3>
+  <p>Oil and Gas</p>
+</div>
+<div id="global6" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="http://www.cnpc.com.cn" target="_blank" style="color:#00ff2a;">cnpc.com.cn</a><br>
+      <a href="https://en.wikipedia.org/wiki/China_National_Petroleum_Corporation" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global7')">
+  <h3>7. Apple Inc.</h3>
+  <p>Technology</p>
+</div>
+<div id="global7" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="https://www.apple.com" target="_blank" style="color:#00ff2a;">apple.com</a><br>
+      <a href="https://en.wikipedia.org/wiki/Apple_Inc." target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global8')">
+  <h3>8. UnitedHealth Group</h3>
+  <p>Healthcare</p>
+</div>
+<div id="global8" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="https://www.unitedhealthgroup.com" target="_blank" style="color:#00ff2a;">unitedhealthgroup.com</a><br>
+      <a href="https://en.wikipedia.org/wiki/UnitedHealth_Group" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global9')">
+  <h3>9. Berkshire Hathaway</h3>
+  <p>Financial Services</p>
+</div>
+<div id="global9" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="https://www.berkshirehathaway.com" target="_blank" style="color:#00ff2a;">berkshirehathaway.com</a><br>
+      <a href="https://en.wikipedia.org/wiki/Berkshire_Hathaway" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+<div class="step" onclick="toggleStep('global10')">
+  <h3>10. CVS Health</h3>
+  <p>Healthcare</p>
+</div>
+<div id="global10" class="connector hidden">
+  <div class="step">
+    <h3>Website</h3>
+    <p>
+      <a href="https://www.cvshealth.com" target="_blank" style="color:#00ff2a;">cvshealth.com</a><br>
+      <a href="https://en.wikipedia.org/wiki/CVS_Health" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+    </p>
+  </div>
+</div>
+
+
+    </div>
+    <div class="step" onclick="toggleStep('global1')">
+        <h3>6. Walmart</h3>
+        <p>Retail</p>
+      </div>
+      <div id="global1" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.walmart.com" target="_blank" style="color:#00ff2a;">walmart.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Walmart" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global2')">
+        <h3>7. Amazon</h3>
+        <p>E-commerce and Cloud Computing</p>
+      </div>
+      <div id="global2" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.amazon.com" target="_blank" style="color:#00ff2a;">amazon.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Amazon_(company)" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global3')">
+        <h3>8. State Grid Corporation of China</h3>
+        <p>Energy</p>
+      </div>
+      <div id="global3" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="http://www.sgcc.com.cn" target="_blank" style="color:#00ff2a;">sgcc.com.cn</a><br>
+            <a href="https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global4')">
+        <h3>9. Saudi Aramco</h3>
+        <p>Oil and Gas</p>
+      </div>
+      <div id="global4" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.aramco.com" target="_blank" style="color:#00ff2a;">aramco.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Saudi_Aramco" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global5')">
+        <h3>10. Sinopec Group</h3>
+        <p>Oil and Gas</p>
+      </div>
+      <div id="global5" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="http://www.sinopecgroup.com" target="_blank" style="color:#00ff2a;">sinopecgroup.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Sinopec" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global6')">
+        <h3>11. China National Petroleum Corporation</h3>
+        <p>Oil and Gas</p>
+      </div>
+      <div id="global6" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="http://www.cnpc.com.cn" target="_blank" style="color:#00ff2a;">cnpc.com.cn</a><br>
+            <a href="https://en.wikipedia.org/wiki/China_National_Petroleum_Corporation" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global7')">
+        <h3>12. Apple Inc.</h3>
+        <p>Technology</p>
+      </div>
+      <div id="global7" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.apple.com" target="_blank" style="color:#00ff2a;">apple.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Apple_Inc." target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global8')">
+        <h3>13. UnitedHealth Group</h3>
+        <p>Healthcare</p>
+      </div>
+      <div id="global8" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.unitedhealthgroup.com" target="_blank" style="color:#00ff2a;">unitedhealthgroup.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/UnitedHealth_Group" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global9')">
+        <h3>14. Berkshire Hathaway</h3>
+        <p>Financial Services</p>
+      </div>
+      <div id="global9" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.berkshirehathaway.com" target="_blank" style="color:#00ff2a;">berkshirehathaway.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/Berkshire_Hathaway" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+      <div class="step" onclick="toggleStep('global10')">
+        <h3>15. CVS Health</h3>
+        <p>Healthcare</p>
+      </div>
+      <div id="global10" class="connector hidden">
+        <div class="step">
+          <h3>Website</h3>
+          <p>
+            <a href="https://www.cvshealth.com" target="_blank" style="color:#00ff2a;">cvshealth.com</a><br>
+            <a href="https://en.wikipedia.org/wiki/CVS_Health" target="_blank" style="color:#00ff2a;">Wikipedia</a>
+          </p>
+        </div>
+      </div>
+      
+
+  </div>
+
+  <script>
+    function toggleStep(stepId) {
+      const step = document.getElementById(stepId);
+      if (step) {
+        step.classList.toggle('hidden');
+      }
+    }
+  </script>
+</body>
+</html>

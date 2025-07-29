@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #05111b;
+      color: white;
+    }
+
+    .logo {
+      background-color: #0b1f2d;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff2a;
+      border-bottom: 2px solid #00ff2a;
+      letter-spacing: 2px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0b1f2d;
+      padding: 10px 20px;
+      border-bottom: 2px solid #00ff2a;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left, .navbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-icon, .profile-icon {
+      font-size: 24px;
+      color: #00ff2a;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link i {
+      margin-right: 6px;
+      color: #00ff2a;
+      font-size: 20px;
+    }
+
+    .nav-link:hover {
+      color: #00ff2a;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-box {
+      padding: 6px 10px 6px 35px;
+      border: 2px solid #00ff2a;
+      border-radius: 5px;
+      background-color: #05111b;
+      color: white;
+      outline: none;
+      width: 250px;
+      margin-top: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #00ff2a;
+      font-size: 18px;
+    }
+
+    /* Responsive Media Query */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar-left, .navbar-right {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .nav-link {
+        margin: 10px 0;
+      }
+
+      .menu-icon, .profile-icon {
+        margin: 10px 0;
+      }
+
+      .search-box {
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .search-container {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">My Career Guide</div>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="menu-icon" onclick="toggleMainMenu()">☰</div>
+      <a href="#" class="nav-link"><i class="fas fa-home"></i>🏡 Home</a>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon">🔍</i>
+        <input type="text" placeholder="Search..." class="search-box">
+      </div>
+    </div>
+    <div class="navbar-right">
+      <a href="#" class="nav-link" onclick="openCourseResources()"><i class="fas fa-book"></i> 📖Course Resources</a>
+      <a href="#" class="nav-link" onclick="aboutUsClick()"><i class="fas fa-info-circle"></i> ℹAbout Us</a>
+      <div class="profile-icon" onclick="profileClick()"><i class="fas fa-user-circle"></i>👤Profile</div>
+    </div>
+  </nav>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Career Roadmap: Indian Railway Management Service (IRMS)</title>
+  <style>
+    body {
+      background-color: #05111b;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .roadmap {
+      position: relative;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .vertical-line {
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #00ff2a;
+    }
+
+    .connector {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .connector::before {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background-color: #00ff2a;
+      position: absolute;
+      left: -60px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .step {
+      background-color: #0b1f2d;
+      padding: 15px 25px;
+      border-left: 5px solid #00ff2a;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ff2a33;
+      min-width: 250px;
+      position: relative;
+      margin-left: 30px;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      color: #00ff2a;
+    }
+
+    .step p {
+      margin: 0;
+      color: #ccc;
+    }
+
+    .subject-tabs {
+      display: none;
+      background-color: #0b1f2d;
+      padding: 10px;
+      margin-left: 20px;
+      border-radius: 8px;
+    }
+
+    .subject-tabs p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+
+    .show-subjects-btn {
+      background-color: #00ff2a;
+      color: #0b1f2d;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .show-subjects-btn:hover {
+      background-color: #00cc22;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: #00ff2a; text-align: center;">Career Roadmap: Indian Railway Management Service (IRMS)</h1>
+  <div class="roadmap">
+    <div class="vertical-line"></div>
+
+    <div class="step" onclick="toggleStep('irms-hsc-step')">
+      <h3>10th SSC</h3>
+      <p>Choose Any Stream (Arts/Commerce/Science)</p>
+    </div>
+
+    <div id="irms-hsc-step" class="connector hidden" onclick="toggleStep('irms-degree-step')">
+      <div class="step">
+        <h3>11th & 12th (HSC)</h3>
+        <p>Focus on subjects for competitive exams</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('irms-hsc-subjects')">Show Subjects</button>
+        <div id="irms-hsc-subjects" class="subject-tabs">
+          <p>Mathematics, Physics, Chemistry, Economics, Geography</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="irms-degree-step" class="connector hidden" onclick="toggleStep('irms-graduation-step')">
+      <div class="step">
+        <h3>Graduation (Any Stream)</h3>
+        <p>Complete a Bachelor's Degree (BA/BCom/BSc/BTech)</p>
+      </div>
+    </div>
+
+    <div id="irms-graduation-step" class="connector hidden" onclick="toggleStep('irms-upsc-apply-step')">
+      <div class="step">
+        <h3>Apply for UPSC Civil Services</h3>
+        <p>Fill UPSC form & select IRMS as a preference</p>
+      </div>
+    </div>
+
+    <div id="irms-upsc-apply-step" class="connector hidden" onclick="toggleStep('irms-prelims-step')">
+      <div class="step">
+        <h3>UPSC Prelims</h3>
+        <p>Qualify GS and CSAT (Objective Type)</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('irms-prelims-subjects')">Prelims Syllabus</button>
+        <div id="irms-prelims-subjects" class="subject-tabs">
+          <p>History, Polity, Geography, Economics, Environment, Reasoning, Comprehension</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="irms-prelims-step" class="connector hidden" onclick="toggleStep('irms-mains-step')">
+      <div class="step">
+        <h3>UPSC Mains</h3>
+        <p>Written: 9 Papers (Essay, GS I-IV, Optional, Language)</p>
+        <button class="show-subjects-btn" onclick="toggleSubjects('irms-mains-subjects')">Mains Syllabus</button>
+        <div id="irms-mains-subjects" class="subject-tabs">
+          <p>GS I-IV: History, Polity, Geography, Economy, Science, Ethics</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="irms-mains-step" class="connector hidden" onclick="toggleStep('irms-interview-step')">
+      <div class="step">
+        <h3>UPSC Interview</h3>
+        <p>Personality Test (based on knowledge, general awareness, ethics)</p>
+      </div>
+    </div>
+
+    <div id="irms-interview-step" class="connector hidden" onclick="toggleStep('irms-allotment-step')">
+      <div class="step">
+        <h3>Get IRMS Allotment</h3>
+        <p>Service allotted based on merit + preferences</p>
+      </div>
+    </div>
+
+    <div id="irms-allotment-step" class="connector hidden" onclick="toggleStep('irms-training-step')">
+      <div class="step">
+        <h3>Training</h3>
+        <p>Complete the Railway Management Training at IRIMEE</p>
+      </div>
+    </div>
+
+    <div id="irms-training-step" class="connector hidden">
+      <div class="step">
+        <h3>Posting</h3>
+        <p>After training, receive posting in Indian Railways</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleStep(stepId) {
+      const step = document.getElementById(stepId);
+      if (step) {
+        step.classList.toggle('hidden');
+      }
+    }
+
+    function toggleSubjects(subjectId) {
+      const subjectTab = document.getElementById(subjectId);
+      if (subjectTab) {
+        subjectTab.style.display = subjectTab.style.display === "block" ? "none" : "block";
+      }
+    }
+  </script>
+</body>
+</html>
